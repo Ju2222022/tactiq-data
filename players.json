@@ -1,6 +1,6 @@
 [
     {
-        "id": "32d217c9-88c0-4e19-adf9-2d212190c203",
+        "id": "d75733e6-da85-40b6-b2af-6e4b8e0df0d2",
         "name": "K. Mbappé",
         "rating": 91,
         "position": "ST",
@@ -22,7 +22,7 @@
         }
     },
     {
-        "id": "62bdf4c8-9e39-4f76-b7c2-c499ecb0de24",
+        "id": "17c36801-b089-4070-8f89-634ff7b95fe1",
         "name": "M. Salah",
         "rating": 91,
         "position": "RM",
@@ -43,7 +43,7 @@
         }
     },
     {
-        "id": "b88f4587-fb63-4b54-bd40-731c2c214886",
+        "id": "975c7285-d7fa-48ae-a8cf-23be080a9447",
         "name": "O. Dembélé",
         "rating": 90,
         "position": "ST",
@@ -65,7 +65,7 @@
         }
     },
     {
-        "id": "c842f269-4d94-4226-8d8a-7ce348f81b53",
+        "id": "bc1391fa-61f1-47ae-977c-98fa01b275e5",
         "name": "E. Haaland",
         "rating": 90,
         "position": "ST",
@@ -84,7 +84,7 @@
         }
     },
     {
-        "id": "bdb7f08c-7d47-4b35-825d-c81e6867aef6",
+        "id": "419afb75-60d9-40fb-b22f-72baeefc8fe1",
         "name": "Rodri",
         "rating": 90,
         "position": "CDM",
@@ -105,7 +105,7 @@
         }
     },
     {
-        "id": "b2dae60e-9bd9-4e6d-8a04-9df0379cccf2",
+        "id": "83bdfdc2-72b8-4b1a-a656-46b81d77145f",
         "name": "V. van Dijk",
         "rating": 90,
         "position": "CB",
@@ -124,7 +124,7 @@
         }
     },
     {
-        "id": "ae5c7cf5-f2ed-46a5-8738-c97929548186",
+        "id": "8be5dfdf-b822-43b2-a266-cfc81194920a",
         "name": "J. Bellingham",
         "rating": 90,
         "position": "CAM",
@@ -145,7 +145,7 @@
         }
     },
     {
-        "id": "e887ab8e-52ef-4034-84bd-e3b4a8af0e14",
+        "id": "2906143c-7068-4ca6-9358-03596678273a",
         "name": "Vini Jr.",
         "rating": 89,
         "position": "LW",
@@ -167,7 +167,7 @@
         }
     },
     {
-        "id": "74724013-a09b-4476-8cb3-1f15c8889090",
+        "id": "3e303aad-db86-45ff-9314-22532b2f06ab",
         "name": "G. Donnarumma",
         "rating": 89,
         "position": "GK",
@@ -186,7 +186,7 @@
         }
     },
     {
-        "id": "18d385f0-5a1b-45fa-af1b-d6950ca897e3",
+        "id": "ca8671ee-f84a-4218-b8b9-981979367714",
         "name": "J. Kimmich",
         "rating": 89,
         "position": "CDM",
@@ -208,7 +208,7 @@
         }
     },
     {
-        "id": "25ef4d9a-b57e-4fd4-948e-c1ca89059e4a",
+        "id": "69ada608-e56b-4dd2-aee4-b047b33a5c73",
         "name": "F. Valverde",
         "rating": 89,
         "position": "CM",
@@ -230,7 +230,7 @@
         }
     },
     {
-        "id": "fa3e2e9f-05fa-47d5-9177-e93ecd93fd74",
+        "id": "976e7325-0962-4b9a-bd83-2c9d655afaa9",
         "name": "Raphinha",
         "rating": 89,
         "position": "LM",
@@ -251,7 +251,7 @@
         }
     },
     {
-        "id": "0d5ff42b-c79d-4d99-93b8-70ac02ba5e13",
+        "id": "bb3603eb-f7da-48ed-987b-063ce616ca79",
         "name": "Pedri",
         "rating": 89,
         "position": "CM",
@@ -273,7 +273,7 @@
         }
     },
     {
-        "id": "6c0fdf6e-b2a5-4f9c-820e-ece7bad88046",
+        "id": "6d4141cb-6dc2-4b87-aa67-1a50404709c6",
         "name": "Alisson",
         "rating": 89,
         "position": "GK",
@@ -292,7 +292,7 @@
         }
     },
     {
-        "id": "83f26fc6-32d2-4d04-8834-e79b89c0c7e3",
+        "id": "5a8f345d-30b2-4902-b88d-24be0f4eb617",
         "name": "Lamine Yamal",
         "rating": 89,
         "position": "RM",
@@ -313,7 +313,7 @@
         }
     },
     {
-        "id": "e414eb62-fcec-41d6-94ea-498050d05dd2",
+        "id": "1e122fa5-efdd-4de0-b532-69146d37c331",
         "name": "T. Courtois",
         "rating": 89,
         "position": "GK",
@@ -332,7 +332,7 @@
         }
     },
     {
-        "id": "08a66365-bad6-457c-afb2-813c59a183da",
+        "id": "53453874-5230-4d42-a7f8-f7aebd4e8dd0",
         "name": "F. Wirtz",
         "rating": 89,
         "position": "CAM",
@@ -354,7 +354,7 @@
         }
     },
     {
-        "id": "de72a657-ed16-4880-aaf8-754012ed7d48",
+        "id": "0aadbd98-d116-4493-8709-d0b53e0caa56",
         "name": "Vitinha",
         "rating": 89,
         "position": "CM",
@@ -376,7 +376,7 @@
         }
     },
     {
-        "id": "aa2c07d0-d412-4f52-a1ed-ed24373fdc9a",
+        "id": "373f928f-4fa3-45b9-b6e0-9da45fe56e68",
         "name": "H. Kane",
         "rating": 89,
         "position": "ST",
@@ -395,7 +395,7 @@
         }
     },
     {
-        "id": "46981b6e-0ee9-43ec-94f1-1ab842088349",
+        "id": "cfea26ad-03ed-4f96-b471-3e71b7a66c81",
         "name": "A. Hakimi",
         "rating": 89,
         "position": "RB",
@@ -416,7 +416,7 @@
         }
     },
     {
-        "id": "ed82cf52-ab9c-4cf4-8418-27ce50761e78",
+        "id": "80cea701-a0d0-40c3-b1ab-9d9e13d0b6fc",
         "name": "A. Isak",
         "rating": 88,
         "position": "ST",
@@ -435,7 +435,7 @@
         }
     },
     {
-        "id": "7cb716fd-1062-43c9-9dc0-9711eeb02508",
+        "id": "911a2c37-4402-4b24-ab3e-5d3c4db828e4",
         "name": "Gabriel",
         "rating": 88,
         "position": "CB",
@@ -454,7 +454,7 @@
         }
     },
     {
-        "id": "1fa7a440-9159-4d1c-87ee-2748b24248ae",
+        "id": "3dd02228-83ed-4139-b4da-441ff50b1eda",
         "name": "J. Musiala",
         "rating": 88,
         "position": "CAM",
@@ -477,7 +477,7 @@
         }
     },
     {
-        "id": "83f94efa-68a7-4cc1-90c8-c41ce14139af",
+        "id": "8c97868f-646e-4692-9622-534639f39dc1",
         "name": "J. Oblak",
         "rating": 88,
         "position": "GK",
@@ -496,7 +496,7 @@
         }
     },
     {
-        "id": "b5d9b315-2e71-4f00-ba81-1b2bddc825aa",
+        "id": "8dec8540-113f-4ee5-832b-524ed8b3be9c",
         "name": "L. Martínez",
         "rating": 88,
         "position": "ST",
@@ -515,7 +515,7 @@
         }
     },
     {
-        "id": "8c561baa-10d1-4a49-8a1e-38814e02e48e",
+        "id": "e3a66f9c-018f-4da2-a3c7-9145a465896d",
         "name": "B. Saka",
         "rating": 88,
         "position": "RW",
@@ -536,7 +536,7 @@
         }
     },
     {
-        "id": "367170cc-4d6f-4cbc-b400-b4bb1cf5120f",
+        "id": "e8b12c28-0667-4b80-8293-490579b56ff9",
         "name": "R. Lewandowski",
         "rating": 88,
         "position": "ST",
@@ -555,7 +555,7 @@
         }
     },
     {
-        "id": "ac55e48c-250d-4850-999e-0959c4a28926",
+        "id": "0b39160e-f7c3-4ef8-933a-15e0540971fa",
         "name": "K. De Bruyne",
         "rating": 87,
         "position": "CM",
@@ -576,7 +576,7 @@
         }
     },
     {
-        "id": "a2335086-9c4e-4e93-b642-c4dbda795e94",
+        "id": "9c1d6030-181c-4ff3-8c27-24d082087f18",
         "name": "A. Bastoni",
         "rating": 87,
         "position": "CB",
@@ -595,7 +595,7 @@
         }
     },
     {
-        "id": "ef1e43eb-8645-4097-af52-50dc220bc24f",
+        "id": "80d79320-2008-4d8c-9c0c-81f4e3f47ac9",
         "name": "Y. Sommer",
         "rating": 87,
         "position": "GK",
@@ -614,7 +614,7 @@
         }
     },
     {
-        "id": "aa11905d-cd57-44c8-aa2d-82892e8a9a2a",
+        "id": "25d0e03f-e67d-4b4c-8e2e-011b0935d9f6",
         "name": "M. Maignan",
         "rating": 87,
         "position": "GK",
@@ -633,7 +633,7 @@
         }
     },
     {
-        "id": "fa6d1d8d-d14a-42b5-bc0f-49c50e7e3ec9",
+        "id": "1464c1a4-6ff4-42e5-b8fa-74a92494c79a",
         "name": "W. Saliba",
         "rating": 87,
         "position": "CB",
@@ -652,7 +652,7 @@
         }
     },
     {
-        "id": "67528c0a-722d-479d-accc-d0561c977e54",
+        "id": "b9efffde-fe64-462e-bc73-366c773655e4",
         "name": "N. Barella",
         "rating": 87,
         "position": "CM",
@@ -671,7 +671,7 @@
         }
     },
     {
-        "id": "58736f20-97a5-4ec3-8b51-0a3f03d86569",
+        "id": "f820ed3a-cf12-4a42-9178-47ede0018fc3",
         "name": "Marquinhos",
         "rating": 87,
         "position": "CB",
@@ -690,7 +690,7 @@
         }
     },
     {
-        "id": "2abbe65b-23ae-4022-9ee2-898b6e14ae26",
+        "id": "ddaca44f-666c-4ce7-bc5c-0a6119cfe4ca",
         "name": "F. de Jong",
         "rating": 87,
         "position": "CM",
@@ -711,7 +711,7 @@
         }
     },
     {
-        "id": "3b04761b-d2a6-419a-b2eb-dbbb8f1bb166",
+        "id": "d1d4bc40-a4cc-452a-95da-11059eb238fa",
         "name": "M. Ødegaard",
         "rating": 87,
         "position": "CM",
@@ -732,7 +732,7 @@
         }
     },
     {
-        "id": "e7648e2d-1778-4c9d-af08-42ad99fbb777",
+        "id": "354c6d61-97c9-4950-9d2e-10fae05dd71c",
         "name": "A. Mac Allister",
         "rating": 87,
         "position": "CM",
@@ -753,7 +753,7 @@
         }
     },
     {
-        "id": "f7541d8f-a0e0-433c-b275-e2f9afb5e7c7",
+        "id": "e20aa670-127a-4429-94ac-f37aaaceba7c",
         "name": "V. Osimhen",
         "rating": 87,
         "position": "ST",
@@ -772,7 +772,7 @@
         }
     },
     {
-        "id": "60286abb-e38c-477a-b921-d70735bb06c5",
+        "id": "dc266c80-765e-4026-bd38-424efbd994e9",
         "name": "David Raya",
         "rating": 87,
         "position": "GK",
@@ -791,7 +791,7 @@
         }
     },
     {
-        "id": "181cd401-9e76-44fa-8429-143a4c0a20af",
+        "id": "77992447-b54c-4fcf-885a-e7b0f1df1568",
         "name": "D. Rice",
         "rating": 87,
         "position": "CDM",
@@ -812,7 +812,7 @@
         }
     },
     {
-        "id": "a854565c-31e9-4cf4-9aa5-55a26d7caa1c",
+        "id": "96c2efef-74de-4f42-94fc-36ac455b71ce",
         "name": "S. Guirassy",
         "rating": 87,
         "position": "ST",
@@ -831,7 +831,7 @@
         }
     },
     {
-        "id": "a6c7b4dd-a696-4c50-a973-3a8b7c5c539d",
+        "id": "45a3aaa9-4185-470c-9eac-0bf2a48c0324",
         "name": "V. Gyökeres",
         "rating": 87,
         "position": "ST",
@@ -850,7 +850,7 @@
         }
     },
     {
-        "id": "e1d93609-8b2f-4dc4-84c6-c0859ff82e4b",
+        "id": "dff66872-f5ac-4d2e-8cfc-cc3a9c8181c6",
         "name": "M. Caicedo",
         "rating": 87,
         "position": "CDM",
@@ -871,7 +871,7 @@
         }
     },
     {
-        "id": "39d174cb-bb85-4f13-8b02-94ede4823d9f",
+        "id": "e8ccd06a-cae6-452a-b061-aefb28cd35c5",
         "name": "Bruno Fernandes",
         "rating": 87,
         "position": "CAM",
@@ -892,7 +892,7 @@
         }
     },
     {
-        "id": "c15ebf74-41db-4f3f-b845-03e5d049ca53",
+        "id": "1f4715d2-de94-44d1-96b0-642a5bf35821",
         "name": "J. Tah",
         "rating": 87,
         "position": "CB",
@@ -911,7 +911,7 @@
         }
     },
     {
-        "id": "2f1c08e8-9f2c-4182-b3f7-9011d678015c",
+        "id": "4eac5bf6-c123-4882-8a9e-8e6d6961960d",
         "name": "C. Palmer",
         "rating": 87,
         "position": "CAM",
@@ -933,7 +933,7 @@
         }
     },
     {
-        "id": "6d6b8af0-f6e0-498f-ab8f-dd7ce53d9473",
+        "id": "b1c64839-906b-4caf-a49f-7b0109092cbd",
         "name": "J. Alvarez",
         "rating": 87,
         "position": "ST",
@@ -952,7 +952,7 @@
         }
     },
     {
-        "id": "0fcd081d-e2e9-44ad-b751-f6cae859ad4b",
+        "id": "6ca4590c-6ca5-4827-aaaa-390692b8c99b",
         "name": "J. Koundé",
         "rating": 87,
         "position": "RB",
@@ -974,7 +974,7 @@
         }
     },
     {
-        "id": "6dc0f42c-0bb8-492f-875d-b34c56a6e87c",
+        "id": "29362f7b-a0e0-441d-b69c-8cf0fb541945",
         "name": "K. Kvaratskhelia",
         "rating": 87,
         "position": "LW",
@@ -996,7 +996,7 @@
         }
     },
     {
-        "id": "87805eaf-9fc6-44c9-b968-8b660038287f",
+        "id": "1e5374f2-814d-4e37-b9c5-fa10fb59f866",
         "name": "I. Konaté",
         "rating": 86,
         "position": "CB",
@@ -1015,7 +1015,7 @@
         }
     },
     {
-        "id": "63e5fe0c-ed7c-4b49-8550-c541e2bf2f23",
+        "id": "b2087d4c-f3ab-4688-8f69-8a921650207b",
         "name": "Nico Williams",
         "rating": 86,
         "position": "LM",
@@ -1037,7 +1037,7 @@
         }
     },
     {
-        "id": "1c6adabd-6bfb-4067-8b6c-b44fa915d9c5",
+        "id": "fdb358a7-c406-4904-b328-2745c42fcbbf",
         "name": "Rúben Dias",
         "rating": 86,
         "position": "CB",
@@ -1056,7 +1056,7 @@
         }
     },
     {
-        "id": "1400f276-c3df-4f63-a44b-0b98a1557960",
+        "id": "f04659d1-6c25-4333-ad7c-0d13343f4528",
         "name": "L. Messi",
         "rating": 86,
         "position": "RW",
@@ -1079,7 +1079,7 @@
         }
     },
     {
-        "id": "014f7843-463f-418a-a617-7ff734c6b851",
+        "id": "759df69e-26f9-4bf3-a906-98e6bd2dbda2",
         "name": "T. Reijnders",
         "rating": 86,
         "position": "CM",
@@ -1101,7 +1101,7 @@
         }
     },
     {
-        "id": "6e88dee9-2bcf-4b21-95fa-1c66f3b938f0",
+        "id": "8edbd134-d9de-4ac1-a704-4c08d1bdc21d",
         "name": "W. Pacho",
         "rating": 86,
         "position": "CB",
@@ -1120,7 +1120,7 @@
         }
     },
     {
-        "id": "29088493-4958-4eac-95e2-1143b2d27c38",
+        "id": "48caed43-0105-4405-81c9-f460ba23a077",
         "name": "S. Tonali",
         "rating": 86,
         "position": "CDM",
@@ -1141,7 +1141,7 @@
         }
     },
     {
-        "id": "dd196b04-a943-415e-8c50-2255a3cbc9c5",
+        "id": "8032333b-25f9-4c70-a66a-395abeb8a3d9",
         "name": "Bruno Guimarães",
         "rating": 86,
         "position": "CM",
@@ -1162,7 +1162,7 @@
         }
     },
     {
-        "id": "c2a295db-9971-4812-9fe7-2bea59e662c5",
+        "id": "446e074d-3e88-4d8b-bb90-530f618d4380",
         "name": "P. Dybala",
         "rating": 86,
         "position": "CAM",
@@ -1183,7 +1183,7 @@
         }
     },
     {
-        "id": "31fd1c08-3d88-4138-94fc-0e38feb4250c",
+        "id": "7e8d32fc-c0ee-42c2-ac5b-2850bcbd6457",
         "name": "M. ter Stegen",
         "rating": 86,
         "position": "GK",
@@ -1202,7 +1202,7 @@
         }
     },
     {
-        "id": "e16cfbf8-bcaa-4a89-81b9-fb43ed5ffb28",
+        "id": "3c17b59d-2d2b-404a-8155-1f36eee6cf89",
         "name": "H. Çalhanoğlu",
         "rating": 86,
         "position": "CDM",
@@ -1223,7 +1223,7 @@
         }
     },
     {
-        "id": "ec275594-ed35-4321-ae60-d79159f074a2",
+        "id": "79f6a7d0-2f48-4b1e-80ff-6bff60ef1519",
         "name": "M. Olise",
         "rating": 86,
         "position": "RM",
@@ -1244,7 +1244,7 @@
         }
     },
     {
-        "id": "2e0d55ea-3988-46c8-a3a9-2d4d3cb0b4a2",
+        "id": "a7ea6b9e-9fe8-40a7-8e1c-f4ee38f2c62a",
         "name": "G. Kobel",
         "rating": 86,
         "position": "GK",
@@ -1263,7 +1263,7 @@
         }
     },
     {
-        "id": "97da8203-5fa2-4d6c-b77f-a5d79ef89a19",
+        "id": "0b3bc77a-dcbe-4644-a4cb-4f5f5471805c",
         "name": "T. Alexander-Arnold",
         "rating": 86,
         "position": "RB",
@@ -1284,7 +1284,7 @@
         }
     },
     {
-        "id": "69b1b8e6-73ff-468f-99a0-1e7d177d715e",
+        "id": "b654e48b-0324-4a31-95b8-4e8762b3c078",
         "name": "A. Rüdiger",
         "rating": 86,
         "position": "CB",
@@ -1303,7 +1303,7 @@
         }
     },
     {
-        "id": "1e40d1e0-a1a9-46b8-aaae-f2ad8fe27393",
+        "id": "262110f7-719e-458d-b368-3307ac45d649",
         "name": "Nuno Mendes",
         "rating": 86,
         "position": "LB",
@@ -1324,7 +1324,7 @@
         }
     },
     {
-        "id": "7823810e-802d-4e70-92db-5cafd39dd7ce",
+        "id": "e4500cd3-8b87-4121-84d9-071a352ef510",
         "name": "João Neves",
         "rating": 85,
         "position": "CM",
@@ -1345,7 +1345,7 @@
         }
     },
     {
-        "id": "fee5ffd4-826d-45a0-ab4d-7f260f02dae5",
+        "id": "aebb7fce-177b-4c54-9032-d7355e2f2602",
         "name": "R. Gravenberch",
         "rating": 85,
         "position": "CDM",
@@ -1366,7 +1366,7 @@
         }
     },
     {
-        "id": "86c5ba9c-369c-4cce-89f9-8d6d0c90176c",
+        "id": "cf54dbbe-672b-48a4-bd50-f9262908d3bf",
         "name": "G. Xhaka",
         "rating": 85,
         "position": "CDM",
@@ -1387,7 +1387,7 @@
         }
     },
     {
-        "id": "74f460bc-ce11-4da9-9715-5f7a9e93907b",
+        "id": "e31924e1-1d40-4936-ac3c-f8fec6c94de2",
         "name": "Ederson",
         "rating": 85,
         "position": "GK",
@@ -1406,7 +1406,7 @@
         }
     },
     {
-        "id": "1c2720ec-7013-4a59-882a-60d9e0757cd9",
+        "id": "be5c349f-134c-49f4-a05f-ee7450594be8",
         "name": "Unai Simón",
         "rating": 85,
         "position": "GK",
@@ -1425,7 +1425,7 @@
         }
     },
     {
-        "id": "672421a6-8d3f-4b81-a7f5-bbd46a47e60e",
+        "id": "a01f257c-65a5-4160-9352-5b2fdd741878",
         "name": "P. Schick",
         "rating": 85,
         "position": "ST",
@@ -1444,7 +1444,7 @@
         }
     },
     {
-        "id": "f336b4f8-0703-4274-869d-048280727176",
+        "id": "37ad862c-a435-4c35-8175-1db193e81121",
         "name": "S. McTominay",
         "rating": 85,
         "position": "CM",
@@ -1466,7 +1466,7 @@
         }
     },
     {
-        "id": "61f82cd4-d1d2-4543-afbb-498e01dc9f39",
+        "id": "ed799641-7a63-48d8-8a38-b3967243a2c2",
         "name": "F. Dimarco",
         "rating": 85,
         "position": "LB",
@@ -1487,7 +1487,7 @@
         }
     },
     {
-        "id": "5f5304f2-7560-41e6-88c2-36458fbeb145",
+        "id": "f6dcc355-181e-4c04-b430-2a0552a6b582",
         "name": "Carvajal",
         "rating": 85,
         "position": "RB",
@@ -1508,7 +1508,7 @@
         }
     },
     {
-        "id": "1ca13bc9-d067-4245-8cbb-035d0409c50c",
+        "id": "c8f51943-5016-4739-8608-12f136bc3632",
         "name": "H. Son",
         "rating": 85,
         "position": "LW",
@@ -1530,7 +1530,7 @@
         }
     },
     {
-        "id": "23521a96-64be-4234-84da-3a7abf8aa6d7",
+        "id": "054e6829-a405-4b6e-b44f-621112cc10f9",
         "name": "B. Mbeumo",
         "rating": 85,
         "position": "RW",
@@ -1552,7 +1552,7 @@
         }
     },
     {
-        "id": "8440b39b-1833-46ec-afc5-5346746d446c",
+        "id": "e84e2d57-2085-4b13-9f94-c7d5721d354b",
         "name": "Y. Tielemans",
         "rating": 85,
         "position": "CM",
@@ -1574,7 +1574,7 @@
         }
     },
     {
-        "id": "a6a70ec1-75a9-4966-89e1-ee50dbbcafbc",
+        "id": "d1148636-c0fa-4dc7-8d6d-0f98c418855a",
         "name": "Fabián Ruiz",
         "rating": 85,
         "position": "CM",
@@ -1595,7 +1595,7 @@
         }
     },
     {
-        "id": "6110708f-78e5-4db1-927b-2280f08f25e6",
+        "id": "c4309654-d951-4095-9d25-d8954d149010",
         "name": "Rodrygo",
         "rating": 85,
         "position": "RW",
@@ -1617,7 +1617,7 @@
         }
     },
     {
-        "id": "657a249a-a11d-4e28-8f3f-d86029967080",
+        "id": "8624ba75-4ab3-4b64-8463-948109892004",
         "name": "D. Doué",
         "rating": 85,
         "position": "RW",
@@ -1640,7 +1640,7 @@
         }
     },
     {
-        "id": "6097bc7d-0990-49ef-a300-d5f2985b74a5",
+        "id": "f15d9a87-7453-49fb-b7a5-ddb0a936b5ec",
         "name": "M. Thuram",
         "rating": 85,
         "position": "ST",
@@ -1659,7 +1659,7 @@
         }
     },
     {
-        "id": "5b703a32-f0b5-4160-8b20-005bdc14f5d2",
+        "id": "79fdf4db-16ac-4fab-9f98-4879d71e9108",
         "name": "P. Foden",
         "rating": 85,
         "position": "RW",
@@ -1682,7 +1682,7 @@
         }
     },
     {
-        "id": "110d1d0c-e38d-4553-9be9-ea221edd7b2e",
+        "id": "c4f31c1b-fc88-47e1-b329-6318fa69e1d0",
         "name": "K. Benzema",
         "rating": 85,
         "position": "ST",
@@ -1703,7 +1703,7 @@
         }
     },
     {
-        "id": "c5402abd-b976-446e-a036-a2ed641b0be0",
+        "id": "6951058c-e68e-4542-a7cf-0d9b4dcec4e8",
         "name": "Cristiano Ronaldo",
         "rating": 85,
         "position": "ST",
@@ -1722,7 +1722,7 @@
         }
     },
     {
-        "id": "32c95491-0a6d-46f5-a3aa-c02f4b288d6f",
+        "id": "7bcbb4be-7b9b-4599-ae1c-0829b535bd77",
         "name": "De Gea",
         "rating": 85,
         "position": "GK",
@@ -1741,7 +1741,7 @@
         }
     },
     {
-        "id": "8a2fb0cb-f163-4a54-9eaf-a0677b808027",
+        "id": "f9e98f39-2134-4d9f-82ee-8836ba9640d8",
         "name": "L. Díaz",
         "rating": 85,
         "position": "LM",
@@ -1763,7 +1763,7 @@
         }
     },
     {
-        "id": "4aa28650-0ea6-4a5c-80c3-8bb6aa92de0a",
+        "id": "23e10ea2-f8e2-48c5-8e14-e53a88394c1b",
         "name": "Bremer",
         "rating": 85,
         "position": "CB",
@@ -1782,7 +1782,7 @@
         }
     },
     {
-        "id": "0fbe2829-6ba3-41aa-9e1e-db5d9617ad70",
+        "id": "29d1ae1f-3425-4df6-a426-25937516c74c",
         "name": "Dani Olmo",
         "rating": 85,
         "position": "CAM",
@@ -1804,7 +1804,7 @@
         }
     },
     {
-        "id": "16e14cf3-e60f-4033-b1aa-bd4776a8fc6c",
+        "id": "07a4d4a0-eedb-44fc-bc7d-12a063a05116",
         "name": "Iñigo Martínez",
         "rating": 85,
         "position": "CB",
@@ -1823,7 +1823,7 @@
         }
     },
     {
-        "id": "fdc7f211-8019-4bed-808d-3f68e3711922",
+        "id": "bbd7aca3-d4e9-4e64-9e05-9a2bbe06c46e",
         "name": "D. Upamecano",
         "rating": 85,
         "position": "CB",
@@ -1842,7 +1842,7 @@
         }
     },
     {
-        "id": "a4d265dc-be4a-4683-895e-c54f756b5134",
+        "id": "27e4dd07-7e7f-40a3-bc83-8a09e052740c",
         "name": "P. Gulácsi",
         "rating": 85,
         "position": "GK",
@@ -1861,7 +1861,7 @@
         }
     },
     {
-        "id": "8d34672c-b765-41eb-9870-abd6a0960f5b",
+        "id": "8db4adef-e8c4-4c5d-b102-0fea6a5e5365",
         "name": "N. Schlotterbeck",
         "rating": 85,
         "position": "CB",
@@ -1880,7 +1880,7 @@
         }
     },
     {
-        "id": "dfe9b71b-7319-44b4-8f17-d7e312ca8f20",
+        "id": "42889850-d5cb-4652-b9b4-85611c6403f4",
         "name": "N. Kanté",
         "rating": 85,
         "position": "CDM",
@@ -1901,7 +1901,7 @@
         }
     },
     {
-        "id": "85726268-888d-4579-af37-afe69fdbd244",
+        "id": "84ff2382-b017-4b53-89d1-d288a505d2fd",
         "name": "E. Martínez",
         "rating": 85,
         "position": "GK",
@@ -1920,7 +1920,7 @@
         }
     },
     {
-        "id": "045f9f26-cbca-4fbb-89ae-5c1478fcee22",
+        "id": "bc38a9ab-9403-4ee6-9118-aee84ee51044",
         "name": "A. Griezmann",
         "rating": 85,
         "position": "ST",
@@ -1942,7 +1942,7 @@
         }
     },
     {
-        "id": "6df1303f-417d-423d-979d-52c6a21a7372",
+        "id": "d11ac674-83bd-4d22-85b5-44d6706ab623",
         "name": "Vivian",
         "rating": 84,
         "position": "CB",
@@ -1961,7 +1961,7 @@
         }
     },
     {
-        "id": "7984fd8e-feb6-49fd-b6ea-c4d401a7a4ef",
+        "id": "71785f3e-bae0-4377-8da6-c864855b8808",
         "name": "X. Simons",
         "rating": 84,
         "position": "CAM",
@@ -1983,7 +1983,7 @@
         }
     },
     {
-        "id": "1dd29823-607f-42f9-ae8a-8a5fdc3ad19b",
+        "id": "89d0c8b3-b4a5-419a-8478-574f4462ef9b",
         "name": "M. Zaccagni",
         "rating": 84,
         "position": "LM",
@@ -2004,7 +2004,7 @@
         }
     },
     {
-        "id": "a42567b2-194f-4ab1-ba62-5ef17be80274",
+        "id": "1aa31e02-684c-481f-b4ea-08125762fd14",
         "name": "C. Pulisic",
         "rating": 84,
         "position": "RW",
@@ -2026,7 +2026,7 @@
         }
     },
     {
-        "id": "0cf6ce24-3cc2-43ef-99a1-227b73041e6d",
+        "id": "85da50fa-c17d-41e7-8ef8-bf7e46425cc8",
         "name": "M. Diaby",
         "rating": 84,
         "position": "RM",
@@ -2047,7 +2047,7 @@
         }
     },
     {
-        "id": "d2bc43c4-5a1f-4eb3-a74a-6670712b8b78",
+        "id": "8a367211-09ce-4e8f-8fae-f3389570a01d",
         "name": "E. Fernández",
         "rating": 84,
         "position": "CM",
@@ -2069,7 +2069,7 @@
         }
     },
     {
-        "id": "986a5dc4-e6b7-4e1b-a96d-df58d4b0016e",
+        "id": "3ac8618c-3f1b-43a0-bb98-203b7140428d",
         "name": "Marcos Llorente",
         "rating": 84,
         "position": "RB",
@@ -2091,7 +2091,7 @@
         }
     },
     {
-        "id": "2b009d5f-304d-46bd-8da4-ef2bf1a4373e",
+        "id": "95620c9e-16f8-402f-8ef0-570da99a89cc",
         "name": "Diogo Costa",
         "rating": 84,
         "position": "GK",
@@ -2110,7 +2110,7 @@
         }
     },
     {
-        "id": "cc67f243-66b2-4bb3-99aa-6485bb74b35b",
+        "id": "56513e4c-e83c-461a-8354-a0852a5b3b1b",
         "name": "A. Davies",
         "rating": 84,
         "position": "LB",
@@ -2131,7 +2131,7 @@
         }
     },
     {
-        "id": "7c11fbf2-d9c6-497f-b440-9752f405056b",
+        "id": "5f8bbbb9-717b-483f-83c0-1846777e1b0c",
         "name": "M. Neuer",
         "rating": 84,
         "position": "GK",
@@ -2150,7 +2150,7 @@
         }
     },
     {
-        "id": "58cc18ee-9a4a-4809-b0c5-cc13fa63b309",
+        "id": "8057aa36-b85b-4292-a57d-b25a4e52fd31",
         "name": "M. Carnesecchi",
         "rating": 84,
         "position": "GK",
@@ -2169,7 +2169,7 @@
         }
     },
     {
-        "id": "ea33f4d5-1627-4ab6-b64c-3a1ad9440bcd",
+        "id": "443be089-2e13-4f60-8781-58883fd91dc5",
         "name": "Sancet",
         "rating": 84,
         "position": "CAM",
@@ -2191,7 +2191,7 @@
         }
     },
     {
-        "id": "60a62611-512c-4d91-95fe-663309174193",
+        "id": "878a6580-5c5f-4f32-9929-dfd0b105efd9",
         "name": "E. Palacios",
         "rating": 84,
         "position": "CM",
@@ -2212,7 +2212,7 @@
         }
     },
     {
-        "id": "44caf0e6-c34a-4958-b098-1762365a6a2e",
+        "id": "a12ae270-5806-4370-b771-718af678e9fd",
         "name": "S. Milinković-Savić",
         "rating": 84,
         "position": "CM",
@@ -2234,7 +2234,7 @@
         }
     },
     {
-        "id": "6194d299-e928-4675-9abd-b51b3c69f17b",
+        "id": "0a4dc3d7-b054-4cc5-9c4f-08964c67ab6a",
         "name": "J. Maddison",
         "rating": 84,
         "position": "CM",
@@ -2255,7 +2255,7 @@
         }
     },
     {
-        "id": "57fabb91-e834-48a1-b5bd-8c67fd165fd4",
+        "id": "0554dea7-3d64-4793-958f-28dd00f1f994",
         "name": "Rafael Leão",
         "rating": 84,
         "position": "LW",
@@ -2276,7 +2276,7 @@
         }
     },
     {
-        "id": "d992e7a2-1566-45ac-90c8-13fac60e1583",
+        "id": "64e52f74-a98e-48de-a4e3-2fa2e7b268fc",
         "name": "A. Tchouaméni",
         "rating": 84,
         "position": "CDM",
@@ -2298,7 +2298,7 @@
         }
     },
     {
-        "id": "12a0e85f-2819-4d41-ab11-8b0a28295f23",
+        "id": "bd826daa-69a9-4e5a-9679-5bfe06608813",
         "name": "Éder Militão",
         "rating": 84,
         "position": "CB",
@@ -2317,7 +2317,7 @@
         }
     },
     {
-        "id": "00434e73-6385-4196-8ed6-5b7abffd9bb6",
+        "id": "0033c073-c7e4-4d94-995d-1079c7bb81f7",
         "name": "R. De Paul",
         "rating": 84,
         "position": "CM",
@@ -2339,7 +2339,7 @@
         }
     },
     {
-        "id": "e75d2cff-457b-45c4-bc2f-730d7296f96f",
+        "id": "55aa2f28-c353-45a8-942d-1de19c887f56",
         "name": "Bernardo Silva",
         "rating": 84,
         "position": "CM",
@@ -2362,7 +2362,7 @@
         }
     },
     {
-        "id": "d8eb85a8-6619-4a73-8d1c-413ccbdf05a1",
+        "id": "208a3fc7-42ed-4d32-8bc5-f2852ecb09ca",
         "name": "Grimaldo",
         "rating": 84,
         "position": "LM",
@@ -2384,7 +2384,7 @@
         }
     },
     {
-        "id": "0bf3f199-eb89-4686-b340-a447d87c7d21",
+        "id": "56a9fb48-2d59-4605-8bf9-f938c69262eb",
         "name": "João Cancelo",
         "rating": 84,
         "position": "RB",
@@ -2406,7 +2406,7 @@
         }
     },
     {
-        "id": "cda40ecd-bc16-4ec4-8bf2-3f66eea906d8",
+        "id": "fa03c38d-9ead-4b7d-913d-089388530143",
         "name": "B. Barcola",
         "rating": 84,
         "position": "LW",
@@ -2428,7 +2428,7 @@
         }
     },
     {
-        "id": "167903db-169f-4a13-b2e7-725c75ddb482",
+        "id": "57bfede9-f276-4031-bbae-8838fc9ecd36",
         "name": "J. Pickford",
         "rating": 84,
         "position": "GK",
@@ -2447,7 +2447,7 @@
         }
     },
     {
-        "id": "b184c9e8-5abb-4733-932b-abed7317e92a",
+        "id": "87b2de10-8084-40a8-8ad2-695c4724a4e5",
         "name": "T. Hernández",
         "rating": 84,
         "position": "LB",
@@ -2468,7 +2468,7 @@
         }
     },
     {
-        "id": "5a1a9d2d-fac3-431e-9962-fa395000eb26",
+        "id": "3be53ac6-9f36-466e-b571-ae0754a95676",
         "name": "J. Gvardiol",
         "rating": 84,
         "position": "LB",
@@ -2490,7 +2490,7 @@
         }
     },
     {
-        "id": "8c14cf21-30b9-4ec9-849b-4a5b6f7480dc",
+        "id": "7efcc38e-4054-4a20-ab0c-5eefedaf5d48",
         "name": "Álex Baena",
         "rating": 84,
         "position": "LM",
@@ -2512,7 +2512,7 @@
         }
     },
     {
-        "id": "3a3d2969-d161-4fe5-b6c1-e6469bc826bc",
+        "id": "cdedd950-904f-48e7-a10c-aedd0c49bd56",
         "name": "Rúben Neves",
         "rating": 84,
         "position": "CDM",
@@ -2533,7 +2533,7 @@
         }
     },
     {
-        "id": "eeff2853-8bf6-4d1d-987b-ef5f0200845d",
+        "id": "f1e09ddd-da00-457c-818f-3a0a44539e64",
         "name": "G. Mamardashvili",
         "rating": 84,
         "position": "GK",
@@ -2552,7 +2552,7 @@
         }
     },
     {
-        "id": "6ab91209-b1d3-4d8e-8c76-d3089c61668e",
+        "id": "bdfe5f3b-e99f-444a-a8e2-2f4f9958f00f",
         "name": "A. Sørloth",
         "rating": 84,
         "position": "ST",
@@ -2574,7 +2574,7 @@
         }
     },
     {
-        "id": "3948bad9-11d4-422d-b4b3-bb86d2e1a3e6",
+        "id": "2eee7acf-e39b-4fa0-86c1-06ac71025087",
         "name": "Marc Cucurella",
         "rating": 84,
         "position": "LB",
@@ -2593,7 +2593,7 @@
         }
     },
     {
-        "id": "dc81b7c3-e70f-413f-9869-7143e0f8bbf7",
+        "id": "45ecc445-5d6a-4f5d-8b48-3706fee5367c",
         "name": "O. Watkins",
         "rating": 84,
         "position": "ST",
@@ -2612,7 +2612,7 @@
         }
     },
     {
-        "id": "4e6452ed-2519-4519-99a3-ddd63b32be90",
+        "id": "ea230073-418b-4512-af0b-0842510a4cbc",
         "name": "M. Locatelli",
         "rating": 84,
         "position": "CDM",
@@ -2633,7 +2633,7 @@
         }
     },
     {
-        "id": "47ec5512-4ec9-47e6-a4b2-e6bc627a1872",
+        "id": "68596e2e-77a3-4307-a519-073ec0bb3bdb",
         "name": "Isco",
         "rating": 84,
         "position": "CAM",
@@ -2655,7 +2655,7 @@
         }
     },
     {
-        "id": "9625bf5c-198b-4bce-9036-61c686e393e4",
+        "id": "111b7d13-eccc-4a8b-aeff-d0ded0dd4892",
         "name": "S. de Vrij",
         "rating": 84,
         "position": "CB",
@@ -2674,7 +2674,7 @@
         }
     },
     {
-        "id": "d77c0816-06cd-4a0e-b2b8-98893ea3d0d5",
+        "id": "d4fbc98d-852d-4e81-a298-26040ff805c4",
         "name": "R. Mahrez",
         "rating": 84,
         "position": "RM",
@@ -2695,7 +2695,7 @@
         }
     },
     {
-        "id": "974479bd-d257-4644-816e-bbac45a82a48",
+        "id": "b33adbdd-0f9f-4932-b139-93b4d47ab092",
         "name": "W. Orban",
         "rating": 84,
         "position": "CB",
@@ -2714,7 +2714,7 @@
         }
     },
     {
-        "id": "554c5df9-9425-420e-abb7-9b4a39a390f1",
+        "id": "bdf84d86-43c8-4166-bdb5-5b3029bb98dd",
         "name": "B. Pavard",
         "rating": 84,
         "position": "CB",
@@ -2733,7 +2733,7 @@
         }
     },
     {
-        "id": "69e9eb0b-3b0b-4eb8-9da2-2b14ea512383",
+        "id": "d82156e1-2ba8-40b1-a6a9-734e1f00c9ee",
         "name": "R. Lukaku",
         "rating": 84,
         "position": "ST",
@@ -2752,7 +2752,7 @@
         }
     },
     {
-        "id": "a9fd9bae-84f3-424f-a086-f95a11867036",
+        "id": "5f8ded0c-2946-4c97-9fd6-82fced23570c",
         "name": "W. Szczęsny",
         "rating": 84,
         "position": "GK",
@@ -2771,7 +2771,7 @@
         }
     },
     {
-        "id": "7e7d6f5d-493f-4a2d-87c7-da58520bedb5",
+        "id": "f55b1a0a-0b27-4ddb-be83-6850eaf920f0",
         "name": "A. Lookman",
         "rating": 84,
         "position": "ST",
@@ -2792,7 +2792,7 @@
         }
     },
     {
-        "id": "dcbb0000-22e5-4877-94ba-f255fa1d3230",
+        "id": "51e4ea6d-89ca-45a9-b610-7b57800219b1",
         "name": "F. Acerbi",
         "rating": 84,
         "position": "CB",
@@ -2811,7 +2811,7 @@
         }
     },
     {
-        "id": "1a6b03f8-05d8-4eab-a0c9-8a404929bdc2",
+        "id": "1108a4c1-cbd4-4e17-8708-777bc094cccd",
         "name": "D. Dumfries",
         "rating": 84,
         "position": "RB",
@@ -2832,7 +2832,7 @@
         }
     },
     {
-        "id": "eeb433bc-f39e-44ce-8efb-43acd705bf3c",
+        "id": "6537272e-e8dd-4e28-9f1c-adb5adbea0c0",
         "name": "C. Gakpo",
         "rating": 84,
         "position": "LM",
@@ -2853,7 +2853,7 @@
         }
     },
     {
-        "id": "712cd872-023e-43c3-b3ca-472f9aaf4e75",
+        "id": "12d2f5fd-a4d5-4ee3-a16b-c8b4304d9581",
         "name": "O. Marmoush",
         "rating": 84,
         "position": "ST",
@@ -2875,7 +2875,7 @@
         }
     },
     {
-        "id": "167f9f03-e470-4a22-8267-dd842edfad2f",
+        "id": "1f48f3b9-1122-47e7-8a2f-c6f9d44a23a3",
         "name": "D. Hancko",
         "rating": 83,
         "position": "CB",
@@ -2897,7 +2897,7 @@
         }
     },
     {
-        "id": "3c54ee70-03bb-4732-b420-4ae96ab383b2",
+        "id": "a929abb8-f877-4679-a7e7-a9fb4de0658b",
         "name": "M. Retegui",
         "rating": 83,
         "position": "ST",
@@ -2916,7 +2916,7 @@
         }
     },
     {
-        "id": "061ca911-fb33-4f10-8490-52fc83628960",
+        "id": "d5502b2f-d36b-43e3-ae9d-4e4ee19b0efb",
         "name": "L. Chevalier",
         "rating": 83,
         "position": "GK",
@@ -2935,7 +2935,7 @@
         }
     },
     {
-        "id": "22a54df5-b079-4417-9a89-53fb60065fa5",
+        "id": "1bf6979e-b579-4cbb-bf67-6cd1e335e67c",
         "name": "A. Dovbyk",
         "rating": 83,
         "position": "ST",
@@ -2954,7 +2954,7 @@
         }
     },
     {
-        "id": "1a075a1f-0bb2-4de0-a324-24bc494d0f1a",
+        "id": "e381d24e-b664-45e8-9de8-2b5e4c192c30",
         "name": "M. Kean",
         "rating": 83,
         "position": "ST",
@@ -2973,7 +2973,7 @@
         }
     },
     {
-        "id": "97e5ef8b-541f-4590-afcb-504908066c8b",
+        "id": "82691a0e-fef5-4e88-8932-250a047eb039",
         "name": "H. Ekitiké",
         "rating": 83,
         "position": "ST",
@@ -2994,7 +2994,7 @@
         }
     },
     {
-        "id": "490c839b-0059-4d24-9268-f7b45c31dd41",
+        "id": "18d57c02-1598-4e6f-8e50-19154fa4178b",
         "name": "Gavi",
         "rating": 83,
         "position": "CM",
@@ -3015,7 +3015,7 @@
         }
     },
     {
-        "id": "ffd3c0e9-0ef5-4e3a-b720-1c114a689bdc",
+        "id": "9e37c8a8-d753-4ee6-8360-f23d57a5eb1d",
         "name": "A. Rrahmani",
         "rating": 83,
         "position": "CB",
@@ -3034,7 +3034,7 @@
         }
     },
     {
-        "id": "d0b73268-426d-4743-b81c-b210ff1253ee",
+        "id": "39b48cb1-12a7-44a5-9c67-b53dac063c44",
         "name": "R. Araujo",
         "rating": 83,
         "position": "CB",
@@ -3055,7 +3055,7 @@
         }
     },
     {
-        "id": "1a5e45f6-31c1-46e5-a6f1-7f17b49bc3f5",
+        "id": "329785e3-5d61-4bf5-b4db-6c3f273220b5",
         "name": "Aleix García",
         "rating": 83,
         "position": "CM",
@@ -3076,7 +3076,7 @@
         }
     },
     {
-        "id": "f5eda1a8-6651-49db-aee7-5cf37a6a4908",
+        "id": "d3dbdbce-88c0-457c-9e32-c71081563b50",
         "name": "L. Modrić",
         "rating": 83,
         "position": "CM",
@@ -3098,7 +3098,7 @@
         }
     },
     {
-        "id": "b08db8f6-0ae3-4330-9a63-c422d16a8520",
+        "id": "41013398-c2e4-4e1b-9f1d-c3ec4d684587",
         "name": "E. Camavinga",
         "rating": 83,
         "position": "CM",
@@ -3120,7 +3120,7 @@
         }
     },
     {
-        "id": "5d7cf625-e50c-4f13-901a-3207c8415085",
+        "id": "1c80b277-72f0-4eb1-a589-267be7537e3a",
         "name": "Mikel Merino",
         "rating": 83,
         "position": "CM",
@@ -3141,7 +3141,7 @@
         }
     },
     {
-        "id": "68f82859-df35-4290-b43c-ac14ad93d264",
+        "id": "62aa6a8b-6202-4824-8c71-58843e82c70f",
         "name": "Joan García",
         "rating": 83,
         "position": "GK",
@@ -3160,7 +3160,7 @@
         }
     },
     {
-        "id": "b1543717-c197-4be4-8eda-a91f6f153d49",
+        "id": "d5de2875-b1a5-4f19-90b8-e10df6d7142e",
         "name": "M. Kovačić",
         "rating": 83,
         "position": "CM",
@@ -3182,7 +3182,7 @@
         }
     },
     {
-        "id": "11d58d00-758e-4d22-98f3-359d9ec21bf3",
+        "id": "9f6370ae-a56c-4fe3-a051-60436211496e",
         "name": "L. Torreira",
         "rating": 83,
         "position": "CDM",
@@ -3203,7 +3203,7 @@
         }
     },
     {
-        "id": "37d54419-22a9-4e32-b762-7852c136e2d4",
+        "id": "0e35bd2e-3246-468a-b66a-5de3d314cb65",
         "name": "Pedro Gonçalves",
         "rating": 83,
         "position": "CAM",
@@ -3225,7 +3225,7 @@
         }
     },
     {
-        "id": "c43ca4a1-c813-433f-bda9-3b44f9a1d887",
+        "id": "ca33da8c-34ed-400a-b908-8b36336ae333",
         "name": "Murillo",
         "rating": 83,
         "position": "CB",
@@ -3244,7 +3244,7 @@
         }
     },
     {
-        "id": "a394242e-dc16-41ba-84b9-c5dab7a9508e",
+        "id": "3de799a6-e2bd-4699-83cb-b396637fbfe7",
         "name": "D. Kulusevski",
         "rating": 83,
         "position": "CM",
@@ -3266,7 +3266,7 @@
         }
     },
     {
-        "id": "af1427ff-8e12-4c63-895e-3adc01d6727c",
+        "id": "50912877-1325-4672-81fa-dee2be6d4abe",
         "name": "D. Szoboszlai",
         "rating": 83,
         "position": "CAM",
@@ -3287,7 +3287,7 @@
         }
     },
     {
-        "id": "cc603d3a-84c9-4d53-9737-58990a37431b",
+        "id": "78ac59e5-7d1a-4b59-9dc6-37eef58c7053",
         "name": "Iago Aspas",
         "rating": 83,
         "position": "RW",
@@ -3309,7 +3309,7 @@
         }
     },
     {
-        "id": "741c3bb3-7914-4d7c-806a-6e2ad708c3a7",
+        "id": "b3913a41-f231-4eb8-8ef2-783d67d12dea",
         "name": "J. Brandt",
         "rating": 83,
         "position": "CAM",
@@ -3330,7 +3330,7 @@
         }
     },
     {
-        "id": "2548251e-37b3-4063-8b5d-a990ff2d52aa",
+        "id": "6919c998-7c82-4d00-a822-38bef767b010",
         "name": "J. Giménez",
         "rating": 83,
         "position": "CB",
@@ -3349,7 +3349,7 @@
         }
     },
     {
-        "id": "f55df543-5cf2-4afc-8b90-9563a33ae38e",
+        "id": "aa0ec5c4-f08c-473e-ae1c-20b42e22d81e",
         "name": "L. Openda",
         "rating": 83,
         "position": "ST",
@@ -3368,7 +3368,7 @@
         }
     },
     {
-        "id": "1db5accc-524c-48b4-8a4b-017f8b2f7e07",
+        "id": "bb3c4ac8-e707-49f6-b2e7-bfa9bcb6c74a",
         "name": "S. Lobotka",
         "rating": 83,
         "position": "CM",
@@ -3389,7 +3389,7 @@
         }
     },
     {
-        "id": "0e7d994d-1909-4d88-9de2-080263b8e129",
+        "id": "3570d9d5-abf0-4847-a706-a5b34aaab8ee",
         "name": "J. Bowen",
         "rating": 83,
         "position": "RM",
@@ -3411,7 +3411,7 @@
         }
     },
     {
-        "id": "55f3159c-67cd-4f03-b4d1-5862b2af3c66",
+        "id": "38ae5875-3648-448f-b850-02eb956bcdd1",
         "name": "M. Sels",
         "rating": 83,
         "position": "GK",
@@ -3430,7 +3430,7 @@
         }
     },
     {
-        "id": "b687c35f-8bfc-466f-bdae-b61dd7784497",
+        "id": "814b2790-7443-46f4-b74e-7c449caa69f9",
         "name": "Palhinha",
         "rating": 83,
         "position": "CDM",
@@ -3451,7 +3451,7 @@
         }
     },
     {
-        "id": "dda4b97d-a8da-42aa-a6c4-d42152f07bbd",
+        "id": "8dda2bf2-3c44-494c-8f41-2594f35c1706",
         "name": "A. Gordon",
         "rating": 83,
         "position": "LW",
@@ -3473,7 +3473,7 @@
         }
     },
     {
-        "id": "16bd91f5-39e7-4ff1-ad47-ea6bf3ded6f0",
+        "id": "c2798521-e3ee-4ff1-960b-4e6f94933ad9",
         "name": "L. Trossard",
         "rating": 83,
         "position": "LW",
@@ -3495,7 +3495,7 @@
         }
     },
     {
-        "id": "8ad4b72f-b8c2-452b-98c3-f29b2925fb98",
+        "id": "8e97f79f-f3af-4325-8c68-35f49887d2ad",
         "name": "Ferran Torres",
         "rating": 83,
         "position": "LW",
@@ -3518,7 +3518,7 @@
         }
     },
     {
-        "id": "3461e494-5370-48e6-a8b7-210a016f6ac8",
+        "id": "0a60be6d-4796-4e96-8f08-b148af82cb95",
         "name": "K. Coman",
         "rating": 83,
         "position": "LM",
@@ -3540,7 +3540,7 @@
         }
     },
     {
-        "id": "06f338d4-8c31-49bc-923e-d25306af91c9",
+        "id": "6b8e99d6-cee3-48d7-8c27-f242675a23de",
         "name": "R. Le Normand",
         "rating": 83,
         "position": "CB",
@@ -3559,7 +3559,7 @@
         }
     },
     {
-        "id": "9316ed98-b6fb-4dbb-889b-ff168bd051bd",
+        "id": "27def4a9-a90d-424a-bc93-3ffccb14d97a",
         "name": "P. Hincapié",
         "rating": 83,
         "position": "CB",
@@ -3581,7 +3581,7 @@
         }
     },
     {
-        "id": "e53ef871-2f73-4eb4-b4f1-104870064e23",
+        "id": "ae229f85-b38b-43d3-a99c-c09b2d4d7eaf",
         "name": "E. Eze",
         "rating": 83,
         "position": "CAM",
@@ -3603,7 +3603,7 @@
         }
     },
     {
-        "id": "686948a1-85bb-4d59-a3bf-1f7632cb70db",
+        "id": "d8a6644e-a816-4a58-9d15-e09c5c64eba7",
         "name": "B. Kamara",
         "rating": 83,
         "position": "CDM",
@@ -3624,7 +3624,7 @@
         }
     },
     {
-        "id": "7058b946-479b-45f8-a9a1-7be560d86f6a",
+        "id": "864da761-7067-44eb-bb61-c041179c12a2",
         "name": "Álex Remiro",
         "rating": 83,
         "position": "GK",
@@ -3643,7 +3643,7 @@
         }
     },
     {
-        "id": "4b3b42bc-d852-42a7-aaf7-0f320cd81854",
+        "id": "9e4f6fda-9239-4205-9468-252dbd45252f",
         "name": "Matheus Cunha",
         "rating": 83,
         "position": "CAM",
@@ -3665,7 +3665,7 @@
         }
     },
     {
-        "id": "47b4a971-f10b-4569-a642-1a9584efac20",
+        "id": "5fad2551-8122-487e-b432-97abc8860496",
         "name": "T. Partey",
         "rating": 83,
         "position": "CDM",
@@ -3687,7 +3687,7 @@
         }
     },
     {
-        "id": "e9c55eb5-e641-4aa3-b359-4b496abd28c3",
+        "id": "419b4784-4567-483a-b7c1-c2d2da789938",
         "name": "Ronaldo Cabrais",
         "rating": 83,
         "position": "CAM",
@@ -3709,7 +3709,7 @@
         }
     },
     {
-        "id": "6179207d-74d7-485f-8fcd-6561a754aabc",
+        "id": "d949e536-24d3-4e21-8733-741a5df1a97c",
         "name": "Balde",
         "rating": 83,
         "position": "LB",
@@ -3730,7 +3730,7 @@
         }
     },
     {
-        "id": "2b3eaa48-ee96-471b-b7e2-1bc91e8e7103",
+        "id": "0ccd4f84-f2c0-4b20-9d7a-0af135dc6938",
         "name": "Ayoze",
         "rating": 83,
         "position": "ST",
@@ -3751,7 +3751,7 @@
         }
     },
     {
-        "id": "26483564-6bd1-45b1-ba3f-f1567ec46fc8",
+        "id": "3172af96-0d7c-4d41-b14d-bbdc45447888",
         "name": "N. Milenković",
         "rating": 83,
         "position": "CB",
@@ -3770,7 +3770,7 @@
         }
     },
     {
-        "id": "df06a5a9-1c35-4ed8-81ba-9166845aff76",
+        "id": "a304252f-a653-4daa-acfd-7021bc3a64be",
         "name": "Zubimendi",
         "rating": 83,
         "position": "CDM",
@@ -3791,7 +3791,7 @@
         }
     },
     {
-        "id": "32243d80-3d79-4fbb-ab79-ef77bece597b",
+        "id": "3cd13141-986d-4896-81d6-e7181b04d4f4",
         "name": "B. White",
         "rating": 83,
         "position": "RB",
@@ -3810,7 +3810,7 @@
         }
     },
     {
-        "id": "3b2bf376-8328-4898-8b57-00ce449232e1",
+        "id": "3c6af9d6-8c27-4e17-97d3-c2040fa46979",
         "name": "A. Stiller",
         "rating": 83,
         "position": "CDM",
@@ -3831,7 +3831,7 @@
         }
     },
     {
-        "id": "37a35d02-eb2b-46ee-9310-f4fd18f91cee",
+        "id": "aa544383-8a2d-4ee5-86ea-eabd2acb0cad",
         "name": "J. Frimpong",
         "rating": 83,
         "position": "RB",
@@ -3853,7 +3853,7 @@
         }
     },
     {
-        "id": "c21768e8-3336-40e4-8e7a-cfa26ec582e2",
+        "id": "97215482-80e6-49ae-bbe1-d0aa54a3e5bd",
         "name": "G. Mancini",
         "rating": 83,
         "position": "CB",
@@ -3872,7 +3872,7 @@
         }
     },
     {
-        "id": "21b2487d-b9a9-4c78-92cc-f88a6451aebb",
+        "id": "570e1d40-7c17-4914-9f69-f458da728a81",
         "name": "O. Baumann",
         "rating": 83,
         "position": "GK",
@@ -3891,7 +3891,7 @@
         }
     },
     {
-        "id": "7a7815a7-2922-4d9c-9727-a7ca1ed884f9",
+        "id": "f6f57a8d-7137-4ffe-a623-732e91dc01cd",
         "name": "H. Mkhitaryan",
         "rating": 83,
         "position": "CM",
@@ -3910,7 +3910,7 @@
         }
     },
     {
-        "id": "5d9c3800-a246-4462-a16b-401d4d6904ce",
+        "id": "fd1d8c2b-b196-4a65-badb-a0a409a6320a",
         "name": "G. Di Lorenzo",
         "rating": 83,
         "position": "RB",
@@ -3932,7 +3932,7 @@
         }
     },
     {
-        "id": "f4cdc682-15ec-4b5f-b7fe-948a7305ae86",
+        "id": "6dfe3703-6133-4bb7-9037-33d46fb14317",
         "name": "S. Mané",
         "rating": 83,
         "position": "LM",
@@ -3955,7 +3955,7 @@
         }
     },
     {
-        "id": "70d76973-eaa6-4766-890c-80f3e8f9dd3c",
+        "id": "284631c0-2b0b-4fb8-8f29-11953cef3f79",
         "name": "Iñaki Williams",
         "rating": 83,
         "position": "RM",
@@ -3977,7 +3977,7 @@
         }
     },
     {
-        "id": "796cc2df-aa0e-44bb-8c35-87dfccd2b904",
+        "id": "1a327c2c-5e71-4d03-963a-47c12e4861ef",
         "name": "İ. Gündoğan",
         "rating": 83,
         "position": "CM",
@@ -3999,7 +3999,7 @@
         }
     },
     {
-        "id": "3ef05333-63fb-437a-82cb-65e7f607562a",
+        "id": "3bd7e87b-5b8b-409f-bfa3-1ab2333fd55a",
         "name": "M. Hjulmand",
         "rating": 83,
         "position": "CDM",
@@ -4020,7 +4020,7 @@
         }
     },
     {
-        "id": "1ff3e0e5-a9a7-4449-bad8-e57e8fa2906d",
+        "id": "e8ba63bc-1867-412e-be86-7ca6e683415f",
         "name": "A. Rabiot",
         "rating": 83,
         "position": "CAM",
@@ -4041,7 +4041,7 @@
         }
     },
     {
-        "id": "5414d240-9df1-464f-bed5-08deae4abadc",
+        "id": "0710d7a2-e741-470d-9b01-c25255a57e3a",
         "name": "N. Aké",
         "rating": 83,
         "position": "CB",
@@ -4063,7 +4063,7 @@
         }
     },
     {
-        "id": "60e3c06f-7064-425b-91c5-c797623b217d",
+        "id": "0dab15e1-e3d8-4efd-afaa-cfb5e2c5d547",
         "name": "T. Kubo",
         "rating": 82,
         "position": "RM",
@@ -4084,7 +4084,7 @@
         }
     },
     {
-        "id": "7ae6220a-05e4-4554-90b4-661cea36a1b9",
+        "id": "1cb6667c-a97e-45da-9b35-f0f56b5cce11",
         "name": "Rafa",
         "rating": 82,
         "position": "CAM",
@@ -4106,7 +4106,7 @@
         }
     },
     {
-        "id": "63d395b2-d079-453c-8e15-1a47404cadd9",
+        "id": "02bc0464-42db-4df3-b158-06982b874def",
         "name": "A. Zambo Anguissa",
         "rating": 82,
         "position": "CM",
@@ -4127,7 +4127,7 @@
         }
     },
     {
-        "id": "f631e3a7-e68b-475d-b0c9-2c5250b1366c",
+        "id": "4b0cb451-416c-4114-9224-ca7a7b4debe8",
         "name": "M. Rogers",
         "rating": 82,
         "position": "CAM",
@@ -4150,7 +4150,7 @@
         }
     },
     {
-        "id": "31377dfb-bbe7-4651-b463-2503bb6a71dc",
+        "id": "bbabd18d-0527-4d26-8aec-16de026f7cd1",
         "name": "D. Raum",
         "rating": 82,
         "position": "LB",
@@ -4171,7 +4171,7 @@
         }
     },
     {
-        "id": "b1b2fa6c-0e4f-4af7-802e-6ed311e03fff",
+        "id": "6e15d32f-f6d2-4b66-9878-e3ad24d517ef",
         "name": "Joelinton",
         "rating": 82,
         "position": "CM",
@@ -4193,7 +4193,7 @@
         }
     },
     {
-        "id": "ec9ebaac-870c-49d3-90ab-a066325bb545",
+        "id": "6c506440-4b8d-43fd-9786-f75a6f9db89d",
         "name": "L. Goretzka",
         "rating": 82,
         "position": "CM",
@@ -4215,7 +4215,7 @@
         }
     },
     {
-        "id": "4e7bf1f2-17ee-4c2d-acf4-a47da58675de",
+        "id": "1cca21a9-676a-471d-8c10-45f9e28ca988",
         "name": "K. Laimer",
         "rating": 82,
         "position": "RB",
@@ -4238,7 +4238,7 @@
         }
     },
     {
-        "id": "abb8ad62-b649-48c1-99fd-cea13b18c159",
+        "id": "4fbe71db-011b-4ffd-b552-b1d134f44c66",
         "name": "J. Mateta",
         "rating": 82,
         "position": "ST",
@@ -4257,7 +4257,7 @@
         }
     },
     {
-        "id": "546e8700-2803-417c-ae43-917fce33420c",
+        "id": "2a771245-b284-4523-98fb-46650cfe2247",
         "name": "J. David",
         "rating": 82,
         "position": "ST",
@@ -4276,7 +4276,7 @@
         }
     },
     {
-        "id": "eddfdef2-0bd5-49bf-96a1-fa4db5607a8c",
+        "id": "0321be2c-9b98-44a9-8a68-2502ab20e0cb",
         "name": "C. De Ketelaere",
         "rating": 82,
         "position": "CAM",
@@ -4298,7 +4298,7 @@
         }
     },
     {
-        "id": "4e25b4c9-0e4f-49b7-9e4b-7f02a43e533f",
+        "id": "cf34f40b-e320-4d37-b745-ba9d45e77152",
         "name": "M. Götze",
         "rating": 82,
         "position": "CM",
@@ -4321,7 +4321,7 @@
         }
     },
     {
-        "id": "5ed48353-b24b-464c-b6d8-a4fbaeaf4ad7",
+        "id": "4c6fe902-0b7c-421e-951e-6b4016d4504d",
         "name": "M. Guéhi",
         "rating": 82,
         "position": "CB",
@@ -4340,7 +4340,7 @@
         }
     },
     {
-        "id": "45cc90cc-3f0e-4031-ad52-f72736c05345",
+        "id": "dfc6e8e3-aea0-498a-976e-f34e710a125f",
         "name": "S. Gnabry",
         "rating": 82,
         "position": "LM",
@@ -4363,7 +4363,7 @@
         }
     },
     {
-        "id": "1e9c1a7f-b987-44f5-8882-b43850d7e89c",
+        "id": "948c4d24-618c-4c10-91f8-b3e21997ecc0",
         "name": "G. Vicario",
         "rating": 82,
         "position": "GK",
@@ -4382,7 +4382,7 @@
         }
     },
     {
-        "id": "68ed88f5-905f-4c97-9f41-af0cde4e0c61",
+        "id": "db713e33-1b84-42e1-90d3-2d2dd25f5937",
         "name": "A. Buongiorno",
         "rating": 82,
         "position": "CB",
@@ -4401,7 +4401,7 @@
         }
     },
     {
-        "id": "43cc1d39-ec27-4ccb-a69e-bfd7463b3a98",
+        "id": "3a5287ab-add2-4713-ab1d-05ca5baf3b4c",
         "name": "W. Anton",
         "rating": 82,
         "position": "CB",
@@ -4420,7 +4420,7 @@
         }
     },
     {
-        "id": "8b7cf20a-fffa-46b7-a2b7-bc713a1e26e9",
+        "id": "2d2fed44-d0f3-42a8-bc18-04c673f3b73c",
         "name": "D. Lukébakio",
         "rating": 82,
         "position": "RM",
@@ -4442,7 +4442,7 @@
         }
     },
     {
-        "id": "0757609e-8a7d-4fec-81e2-0ea0f67854e2",
+        "id": "90acc221-f7a1-4942-86dd-c4e181687e3e",
         "name": "A. Robinson",
         "rating": 82,
         "position": "LB",
@@ -4463,7 +4463,7 @@
         }
     },
     {
-        "id": "63598438-9ce1-4777-9d21-18f6bc689f47",
+        "id": "d687c1db-3de4-4b2a-b475-294938242fac",
         "name": "R. Orsolini",
         "rating": 82,
         "position": "RM",
@@ -4484,7 +4484,7 @@
         }
     },
     {
-        "id": "e9b9b07a-b94e-4732-8e1a-5bad55d107a9",
+        "id": "67bedf73-e1fc-49d8-b54f-66614456f0c3",
         "name": "A. Budimir",
         "rating": 82,
         "position": "ST",
@@ -4503,7 +4503,7 @@
         }
     },
     {
-        "id": "3c79faa9-d165-4830-b525-9cc15236b234",
+        "id": "4f7ff4a8-7ebd-42d9-9f05-19f75014ac44",
         "name": "C. Romero",
         "rating": 82,
         "position": "CB",
@@ -4522,7 +4522,7 @@
         }
     },
     {
-        "id": "a953a8ce-0cbd-47c3-b4ab-258b44e0083b",
+        "id": "f1dc1561-7b9f-4527-9348-89f7a2394a94",
         "name": "R. Koch",
         "rating": 82,
         "position": "CB",
@@ -4541,7 +4541,7 @@
         }
     },
     {
-        "id": "bd49e237-9b53-4074-8a7a-0e79b5825591",
+        "id": "29c8d2e5-5e2c-472f-bceb-629a4409b400",
         "name": "M. Mittelstädt",
         "rating": 82,
         "position": "LB",
@@ -4562,7 +4562,7 @@
         }
     },
     {
-        "id": "533e1350-6bcc-4ca3-a1c9-2bd289b19c81",
+        "id": "4adb1107-310e-4b86-9302-ee42a0f5d24c",
         "name": "V. Pavlidis",
         "rating": 82,
         "position": "ST",
@@ -4583,7 +4583,7 @@
         }
     },
     {
-        "id": "8362b8ab-aa68-43aa-a7c8-ad3515fa8e2b",
+        "id": "6fb5d33c-d7c4-4c38-ae41-c1fc223b213c",
         "name": "F. Schär",
         "rating": 82,
         "position": "CB",
@@ -4602,7 +4602,7 @@
         }
     },
     {
-        "id": "38ccf7da-684a-4f11-b788-c53f5b5ceb2e",
+        "id": "9af2afbe-637a-4441-96c9-4d815263d253",
         "name": "Éderson",
         "rating": 82,
         "position": "CM",
@@ -4621,7 +4621,7 @@
         }
     },
     {
-        "id": "d5eb813d-131a-4a96-949b-a33708c996ac",
+        "id": "d7bb6d75-5dad-49f4-807b-4cc39d19fa79",
         "name": "M. Gibbs-White",
         "rating": 82,
         "position": "CAM",
@@ -4642,7 +4642,7 @@
         }
     },
     {
-        "id": "5b1a3919-3bab-4aa8-a0e0-1bc0f69d958b",
+        "id": "f774102a-43e0-41e8-8e4f-c3c28b96563d",
         "name": "I. Provedel",
         "rating": 82,
         "position": "GK",
@@ -4661,7 +4661,7 @@
         }
     },
     {
-        "id": "f63ec401-bf53-4279-bf14-39c51e924316",
+        "id": "a74d3ac6-c315-4fac-a784-16f82dcdf562",
         "name": "G. Rulli",
         "rating": 82,
         "position": "GK",
@@ -4680,7 +4680,7 @@
         }
     },
     {
-        "id": "a8981401-2419-4ae5-b219-e7e92b632024",
+        "id": "2aabf29f-1778-4277-99fa-e7ff02b57afb",
         "name": "D. Vlahović",
         "rating": 82,
         "position": "ST",
@@ -4699,7 +4699,7 @@
         }
     },
     {
-        "id": "077389c1-14f8-48fa-9bae-54409fe30ca4",
+        "id": "ee43d28a-a481-4189-bdeb-a5f1ec526ac4",
         "name": "J. Timber",
         "rating": 82,
         "position": "RB",
@@ -4722,7 +4722,7 @@
         }
     },
     {
-        "id": "a18d2349-de19-4187-863f-fb06861a43f0",
+        "id": "5b9ca389-da87-45bf-86f2-6f1c6d19919a",
         "name": "Pau Cubarsí",
         "rating": 82,
         "position": "CB",
@@ -4741,7 +4741,7 @@
         }
     },
     {
-        "id": "3f3842ff-f491-4212-9a1a-ec6c3f7c5ad7",
+        "id": "889e77b1-0dfc-4265-8812-24371f5880ee",
         "name": "L. Sané",
         "rating": 82,
         "position": "RM",
@@ -4763,7 +4763,7 @@
         }
     },
     {
-        "id": "cb5955a6-4303-4469-a169-89de5701ca15",
+        "id": "d64e1f5b-cbd6-44d1-9909-1938932aa881",
         "name": "Fabinho",
         "rating": 82,
         "position": "CDM",
@@ -4784,7 +4784,7 @@
         }
     },
     {
-        "id": "e042532e-4c4d-43cc-a255-a1c02b7b1b53",
+        "id": "62f04805-40dc-46b7-aaca-da7e5324e333",
         "name": "J. Stones",
         "rating": 82,
         "position": "CB",
@@ -4805,7 +4805,7 @@
         }
     },
     {
-        "id": "702106c2-78f0-438c-959a-83f09a6f4647",
+        "id": "77984c1a-9ff5-48fb-87fe-c9caf3e24c6a",
         "name": "Oyarzabal",
         "rating": 82,
         "position": "ST",
@@ -4827,7 +4827,7 @@
         }
     },
     {
-        "id": "27f1399f-fa9b-4323-868b-277c723ef49f",
+        "id": "b3ada40e-a891-41ff-8f0c-f66299e021b9",
         "name": "Y. Bounou",
         "rating": 82,
         "position": "GK",
@@ -4846,7 +4846,7 @@
         }
     },
     {
-        "id": "3b2b0e4c-a86c-4f85-a287-0fb3b0b518e2",
+        "id": "122a6b89-cb2c-49df-9acb-9cc97ae48a2a",
         "name": "D. Sánchez",
         "rating": 82,
         "position": "CB",
@@ -4865,7 +4865,7 @@
         }
     },
     {
-        "id": "257d7668-d05f-4e76-b9b8-ea8e674498b9",
+        "id": "f630ea0a-6bfe-4ebe-906d-64094d377489",
         "name": "Trincão",
         "rating": 82,
         "position": "CAM",
@@ -4888,7 +4888,7 @@
         }
     },
     {
-        "id": "44227efe-5509-48f4-94e3-3413cd4c11ca",
+        "id": "89456c1e-6429-43e0-ac82-c305d3aced49",
         "name": "Ibañez",
         "rating": 82,
         "position": "CB",
@@ -4907,7 +4907,7 @@
         }
     },
     {
-        "id": "5ca91c46-c777-45f5-929e-7bf8810acffe",
+        "id": "4aee62ec-e820-4124-92db-9584368ee950",
         "name": "K. Havertz",
         "rating": 82,
         "position": "ST",
@@ -4929,7 +4929,7 @@
         }
     },
     {
-        "id": "e2c097d0-a4b9-4cf6-aaeb-e8322d9dce37",
+        "id": "50980642-e713-43ab-8378-1bff7b49d3a2",
         "name": "A. Romagnoli",
         "rating": 82,
         "position": "CB",
@@ -4948,7 +4948,7 @@
         }
     },
     {
-        "id": "a8f7aa6a-aea9-4212-89a4-3ce358934c36",
+        "id": "d28fd55e-6bf6-45d3-a59e-56b1bb67dfe3",
         "name": "K. Mitoma",
         "rating": 82,
         "position": "LM",
@@ -4969,7 +4969,7 @@
         }
     },
     {
-        "id": "50a879a4-a4eb-4998-b2e0-5b4dbe0a6daa",
+        "id": "347f6094-a6b4-4979-9fd0-9af2e9d8a4d6",
         "name": "S. Botman",
         "rating": 82,
         "position": "CB",
@@ -4988,7 +4988,7 @@
         }
     },
     {
-        "id": "981b6fda-4c76-4c87-84d0-cdd76d188abe",
+        "id": "ce43c416-495a-4153-9415-d8d688ee9992",
         "name": "K. Koulibaly",
         "rating": 82,
         "position": "CB",
@@ -5007,7 +5007,7 @@
         }
     },
     {
-        "id": "548ab294-762a-489e-ac43-f76c222ae9f4",
+        "id": "2fc98a1a-ec44-41b7-ab3f-9bdfdfec0d8c",
         "name": "N. Otamendi",
         "rating": 82,
         "position": "CB",
@@ -5026,7 +5026,7 @@
         }
     },
     {
-        "id": "721aa83a-7ac9-419a-b7e7-3c9ecd2c82b1",
+        "id": "3a0da1c0-9c05-4820-9af3-9c8fa88d9ebf",
         "name": "M. van de Ven",
         "rating": 82,
         "position": "CB",
@@ -5048,7 +5048,7 @@
         }
     },
     {
-        "id": "a456d631-ab95-4882-86f9-a5619bb9a766",
+        "id": "a32c334e-bbad-4bfd-af8a-ee0f1bae6285",
         "name": "Brahim",
         "rating": 82,
         "position": "RM",
@@ -5071,7 +5071,7 @@
         }
     },
     {
-        "id": "ff2889a1-8725-4d4b-89bc-efaa6eb08cf2",
+        "id": "19cba86e-2a7b-4f81-8457-b0c360fe96ce",
         "name": "A. Robertson",
         "rating": 82,
         "position": "LB",
@@ -5092,7 +5092,7 @@
         }
     },
     {
-        "id": "20e52eef-56b3-4dc0-a0e7-d132fba32b71",
+        "id": "91fd791f-2985-4948-a52b-3aea437b358f",
         "name": "S. Al Dawsari",
         "rating": 82,
         "position": "LM",
@@ -5113,7 +5113,7 @@
         }
     },
     {
-        "id": "8a94a334-fc0c-4416-95f0-9bc185d1fcb4",
+        "id": "9a26eea9-44c1-4414-aa0b-bd684dcb656d",
         "name": "D. Zakaria",
         "rating": 82,
         "position": "CDM",
@@ -5134,7 +5134,7 @@
         }
     },
     {
-        "id": "4fc10976-e1b2-4e00-b42d-4add9e28c0cb",
+        "id": "ac27777f-9d06-4a62-b6ed-bd8056825577",
         "name": "M. de Ligt",
         "rating": 82,
         "position": "CB",
@@ -5153,7 +5153,7 @@
         }
     },
     {
-        "id": "a08698d3-206c-411f-a558-df1cc5e603f7",
+        "id": "cda4f912-e8f8-45ff-bdda-9159ce9add06",
         "name": "C. Wood",
         "rating": 82,
         "position": "ST",
@@ -5172,7 +5172,7 @@
         }
     },
     {
-        "id": "a145d4d6-10c0-41aa-8080-a43c96abdfa2",
+        "id": "9e744380-85f6-48ce-b9da-540a6be61e49",
         "name": "Y. Wissa",
         "rating": 82,
         "position": "ST",
@@ -5191,7 +5191,7 @@
         }
     },
     {
-        "id": "89db91bc-df85-44cf-a21c-65d349503ebf",
+        "id": "40c41796-292a-4b0e-8f17-d541fd8fcc26",
         "name": "Nacho Fernández",
         "rating": 82,
         "position": "CB",
@@ -5214,7 +5214,7 @@
         }
     },
     {
-        "id": "b9aeb195-5537-4eb3-9ecb-5060c5f13a57",
+        "id": "247611d8-2d92-4000-a494-81ff7ae523cd",
         "name": "M. Akanji",
         "rating": 82,
         "position": "CB",
@@ -5233,7 +5233,7 @@
         }
     },
     {
-        "id": "4a680494-fc67-44e6-842e-77d16dfdf5d8",
+        "id": "dab62eaa-b39b-44ec-81a9-d6424c3be948",
         "name": "M. Guendouzi",
         "rating": 82,
         "position": "CDM",
@@ -5254,7 +5254,7 @@
         }
     },
     {
-        "id": "34da9d37-04d0-43fe-9c14-0289b3f75b3e",
+        "id": "e0088401-97e3-48ef-b2d4-9166b3029f84",
         "name": "Parejo",
         "rating": 82,
         "position": "CM",
@@ -5275,7 +5275,7 @@
         }
     },
     {
-        "id": "36036950-df00-4b16-9851-24bbab472df6",
+        "id": "87dc51b6-960e-482d-a769-1da2adb92d74",
         "name": "M. Kerkez",
         "rating": 82,
         "position": "LB",
@@ -5296,7 +5296,7 @@
         }
     },
     {
-        "id": "49b612c4-70dc-493e-8395-3d677367413c",
+        "id": "766a2073-dbfb-4f77-8feb-7e088b6f5423",
         "name": "Malcom",
         "rating": 82,
         "position": "CAM",
@@ -5319,7 +5319,7 @@
         }
     },
     {
-        "id": "d163bd81-7ea5-4a3f-b13d-6a1616c057ab",
+        "id": "24d26779-2b07-424a-92b3-f4d93458d517",
         "name": "Berenguer",
         "rating": 82,
         "position": "LM",
@@ -5342,7 +5342,7 @@
         }
     },
     {
-        "id": "83c1960b-a597-4be2-afa9-5c2aadcbd0d4",
+        "id": "7a434e93-e064-4132-9885-bb50a3499825",
         "name": "E. Can",
         "rating": 82,
         "position": "CB",
@@ -5364,7 +5364,7 @@
         }
     },
     {
-        "id": "cf7a08b8-a5fe-4374-9aa0-0af84e07d923",
+        "id": "a41b1310-77c1-4002-8bfa-a18ffcdc83cd",
         "name": "E. Konsa",
         "rating": 82,
         "position": "CB",
@@ -5386,7 +5386,7 @@
         }
     },
     {
-        "id": "a9c95d42-e2a6-449d-9f7d-858e44c929e6",
+        "id": "446d3b9e-18d5-4f9a-9fb3-a7a0c4fa701e",
         "name": "J. Burkardt",
         "rating": 82,
         "position": "ST",
@@ -5405,7 +5405,7 @@
         }
     },
     {
-        "id": "004b8a82-713a-471e-8615-7b7015b17edb",
+        "id": "42bdb6c3-9b0a-4893-b0b1-b701edb19253",
         "name": "M. Svilar",
         "rating": 82,
         "position": "GK",
@@ -5424,7 +5424,7 @@
         }
     },
     {
-        "id": "f0cf8178-d749-4fd5-9e55-7427e2b744c7",
+        "id": "75fa7e20-bed6-47ed-ad0b-f3f09f83e577",
         "name": "Savinho",
         "rating": 82,
         "position": "RW",
@@ -5446,7 +5446,7 @@
         }
     },
     {
-        "id": "dd228951-5304-4f2d-a62d-519a35d050df",
+        "id": "aa470496-f25b-45ed-a757-2b2a08085df3",
         "name": "M. Greenwood",
         "rating": 82,
         "position": "RM",
@@ -5468,7 +5468,7 @@
         }
     },
     {
-        "id": "64c5d37f-98c2-484f-809c-22b419751dc3",
+        "id": "f4b76084-7327-48ff-8aec-c30baf940ff5",
         "name": "D. Zapata",
         "rating": 82,
         "position": "ST",
@@ -5487,7 +5487,7 @@
         }
     },
     {
-        "id": "ae88feaf-8e4e-4c76-a01d-944294f814ff",
+        "id": "aac4b4a4-dc52-42fe-ba76-515e8675d4be",
         "name": "K. Casteels",
         "rating": 82,
         "position": "GK",
@@ -5506,7 +5506,7 @@
         }
     },
     {
-        "id": "f2371b60-9620-4312-a979-75ab33e86c8f",
+        "id": "4eb4962e-7df6-4bdb-9b1d-9a9621ba77dd",
         "name": "Á. Di María",
         "rating": 82,
         "position": "RW",
@@ -5527,7 +5527,7 @@
         }
     },
     {
-        "id": "0df12433-cb60-4c0b-9361-6f3ab8c6ed7b",
+        "id": "07592da6-92c9-40bf-a598-50a66ade0dce",
         "name": "D. Huijsen",
         "rating": 82,
         "position": "CB",
@@ -5546,7 +5546,7 @@
         }
     },
     {
-        "id": "652f3d2b-8e54-4fca-b50f-9ecaeae5d91e",
+        "id": "53f62669-60fd-44f7-8347-3a69ccc9c325",
         "name": "Lucas Mantela",
         "rating": 82,
         "position": "GK",
@@ -5565,7 +5565,7 @@
         }
     },
     {
-        "id": "c0f8fab4-69a9-4a42-8656-41ac820cfa5f",
+        "id": "39d50216-7428-430f-852e-efc3d792ecd6",
         "name": "M. Ginter",
         "rating": 82,
         "position": "CB",
@@ -5584,7 +5584,7 @@
         }
     },
     {
-        "id": "998aca2f-0f7d-41b0-9ef3-aa10d58c8cca",
+        "id": "90dcf1f1-df7b-49dd-8efb-928dfeefcffa",
         "name": "A. Laporte",
         "rating": 82,
         "position": "CB",
@@ -5603,7 +5603,7 @@
         }
     },
     {
-        "id": "3a0b4505-8a83-4473-8940-963241f0e647",
+        "id": "86b18c52-0f15-4a91-996a-5b55a9351391",
         "name": "Y. En-Nesyri",
         "rating": 82,
         "position": "ST",
@@ -5622,7 +5622,7 @@
         }
     },
     {
-        "id": "4565bd92-6f07-49f7-bfa7-f97f37fe2337",
+        "id": "835bb1ef-ec17-4e24-bbd0-9f6d4e9cf5c6",
         "name": "Kim Min Jae",
         "rating": 82,
         "position": "CB",
@@ -5641,7 +5641,7 @@
         }
     },
     {
-        "id": "a513ba74-a3dc-44c6-991e-51fbf2ddffaf",
+        "id": "ac2bf9c3-093a-4278-83b8-9f83f372a92d",
         "name": "P. Højbjerg",
         "rating": 82,
         "position": "CDM",
@@ -5662,7 +5662,7 @@
         }
     },
     {
-        "id": "65872d61-572a-4fee-9f1e-d73e12805794",
+        "id": "9361e6ae-5089-4226-bbc3-8a1ec97fb73b",
         "name": "Pablo Barrios",
         "rating": 82,
         "position": "CM",
@@ -5683,7 +5683,7 @@
         }
     },
     {
-        "id": "f8117f1d-a066-4ca3-8363-022161975f13",
+        "id": "90f92fa3-1bf3-4be1-8ee7-980db9660686",
         "name": "R. Doan",
         "rating": 82,
         "position": "RM",
@@ -5705,7 +5705,7 @@
         }
     },
     {
-        "id": "380271b0-1643-4ec7-9a39-2ecafa4ce331",
+        "id": "db098676-ad49-43d1-94af-3265eaefe5b0",
         "name": "D. Berardi",
         "rating": 82,
         "position": "RW",
@@ -5726,7 +5726,7 @@
         }
     },
     {
-        "id": "9d6a97ce-a806-4648-82b5-b5aed6e5b3bc",
+        "id": "ce0382cf-fd99-4fda-bbcb-63a8151750f1",
         "name": "A. Meret",
         "rating": 82,
         "position": "GK",
@@ -5745,7 +5745,7 @@
         }
     },
     {
-        "id": "f2d02d6a-a125-4ab9-9c9f-4704d1eb3c0b",
+        "id": "4a913f7c-c37c-402c-8023-8ab899b2bb16",
         "name": "O. Kökçü",
         "rating": 82,
         "position": "CM",
@@ -5767,7 +5767,7 @@
         }
     },
     {
-        "id": "8ba2cc84-9d9e-4399-ae53-f8dd6980d8a9",
+        "id": "72920f8a-039c-4f32-996f-5f26d2aedb14",
         "name": "M. Tillman",
         "rating": 82,
         "position": "CAM",
@@ -5789,7 +5789,7 @@
         }
     },
     {
-        "id": "8a09a5ce-3634-4e81-87cd-7ee23e8e3b21",
+        "id": "a334a457-a5e4-4e4b-8617-e27363103f88",
         "name": "G. Lo Celso",
         "rating": 82,
         "position": "CAM",
@@ -5811,7 +5811,7 @@
         }
     },
     {
-        "id": "db41977e-6f62-4886-a409-2bb0bd8e558e",
+        "id": "13f06edf-36eb-44d4-8212-f07599be7c5c",
         "name": "D. Alaba",
         "rating": 82,
         "position": "CB",
@@ -5833,7 +5833,7 @@
         }
     },
     {
-        "id": "d973a0a3-5a1b-4b42-991e-730ddf7a3e16",
+        "id": "1125ece0-1eea-4578-8828-75fff2466573",
         "name": "Pedro Porro",
         "rating": 82,
         "position": "RB",
@@ -5854,7 +5854,7 @@
         }
     },
     {
-        "id": "793711ea-0cec-485f-ae63-51aa0ad2d16c",
+        "id": "b3bec31e-0f94-4de4-9049-44fec4b47898",
         "name": "F. Nmecha",
         "rating": 82,
         "position": "CDM",
@@ -5875,7 +5875,7 @@
         }
     },
     {
-        "id": "f4f15d4f-2ee6-4d63-9a27-56f531c418ca",
+        "id": "334764a3-f7d3-4d3c-a844-4756db4c0097",
         "name": "Otávio",
         "rating": 82,
         "position": "CAM",
@@ -5897,7 +5897,7 @@
         }
     },
     {
-        "id": "21514154-7c2e-4077-8cef-ffed93b98f21",
+        "id": "982a09c2-6613-446c-8f07-790939144b2f",
         "name": "T. Koopmeiners",
         "rating": 81,
         "position": "CAM",
@@ -5918,7 +5918,7 @@
         }
     },
     {
-        "id": "2c608298-7556-44f9-92dd-22b543382f99",
+        "id": "a47843b1-5cd7-4999-98a3-e6072b624bda",
         "name": "C. Tolisso",
         "rating": 81,
         "position": "CM",
@@ -5940,7 +5940,7 @@
         }
     },
     {
-        "id": "15ffddf0-a49a-4791-aa0b-894a67ed2722",
+        "id": "3327f23a-7b8a-415d-b15b-a228e07abb81",
         "name": "Sergi Darder",
         "rating": 81,
         "position": "LM",
@@ -5963,7 +5963,7 @@
         }
     },
     {
-        "id": "32242911-6a06-42e4-94ee-cb1a375e93c9",
+        "id": "669d45b3-e79c-42ff-a76f-cada796d9632",
         "name": "R. James",
         "rating": 81,
         "position": "RB",
@@ -5982,7 +5982,7 @@
         }
     },
     {
-        "id": "b07becd6-4b5f-4034-976e-fd9921d60375",
+        "id": "77cd3801-176f-4b76-8b69-105326911d17",
         "name": "M. Brozović",
         "rating": 81,
         "position": "CDM",
@@ -6003,7 +6003,7 @@
         }
     },
     {
-        "id": "6ebf0684-f347-4b13-9572-bb353be23b81",
+        "id": "16feacd0-7665-4002-9b06-24ee3a383d94",
         "name": "Y. Carrasco",
         "rating": 81,
         "position": "LW",
@@ -6024,7 +6024,7 @@
         }
     },
     {
-        "id": "ec916ff7-6b51-487a-853f-abb4fa80ac10",
+        "id": "483fcf5f-8e8b-4e14-bfa1-34ea68d862df",
         "name": "J. McGinn",
         "rating": 81,
         "position": "LM",
@@ -6047,7 +6047,7 @@
         }
     },
     {
-        "id": "704fc513-dcb4-43bc-bea3-aed6382496b0",
+        "id": "b6862219-f3c9-4d3d-b45d-6ca728519196",
         "name": "I. Perišić",
         "rating": 81,
         "position": "RW",
@@ -6069,7 +6069,7 @@
         }
     },
     {
-        "id": "66004b9e-608c-43b5-9d24-99c870aac003",
+        "id": "f60b5c24-6c61-4153-85ec-9e3f9362f5e5",
         "name": "C. Gallagher",
         "rating": 81,
         "position": "CM",
@@ -6091,7 +6091,7 @@
         }
     },
     {
-        "id": "8667e134-1f43-410a-a24f-290ee5d71273",
+        "id": "17734bec-17ce-4542-b672-b53ebe81339d",
         "name": "R. Freuler",
         "rating": 81,
         "position": "CDM",
@@ -6112,7 +6112,7 @@
         }
     },
     {
-        "id": "258ecfce-c847-4228-b321-fbc91e995282",
+        "id": "981367cb-d85c-4d07-92d8-77b440f3a38c",
         "name": "E. Tapsoba",
         "rating": 81,
         "position": "CB",
@@ -6131,7 +6131,7 @@
         }
     },
     {
-        "id": "e22fc190-1c28-47fc-ab66-8f6da2c7bd7f",
+        "id": "ad70a76d-d52e-45b6-972c-82d0abc11b68",
         "name": "L. Hernández",
         "rating": 81,
         "position": "CB",
@@ -6153,7 +6153,7 @@
         }
     },
     {
-        "id": "dfd9fb71-5fc6-4b7c-9394-4f8d6ec46f2b",
+        "id": "f2ab6f77-0637-4a6a-a3f6-c9b075e8bcc5",
         "name": "L. Balerdi",
         "rating": 81,
         "position": "CB",
@@ -6172,7 +6172,7 @@
         }
     },
     {
-        "id": "333525b1-7d02-41e5-ba70-20a6c61b6e27",
+        "id": "235aeabc-9295-484f-803d-a5e3e5debb89",
         "name": "Nailton Suzuki",
         "rating": 81,
         "position": "CAM",
@@ -6194,7 +6194,7 @@
         }
     },
     {
-        "id": "38cbbb41-d0a3-4bda-90db-6757d0538faa",
+        "id": "fcb93a40-d48c-4806-b114-af72aa7778b5",
         "name": "Isi",
         "rating": 81,
         "position": "CAM",
@@ -6217,7 +6217,7 @@
         }
     },
     {
-        "id": "04d62470-a3b6-4fd4-919b-b384eab80077",
+        "id": "f24bb7cb-3c8e-454e-808c-99edc62a13f8",
         "name": "K. Adeyemi",
         "rating": 81,
         "position": "RM",
@@ -6240,7 +6240,7 @@
         }
     },
     {
-        "id": "09c37585-7350-418f-a8d7-88afc40f4ec4",
+        "id": "ff10c334-83aa-4bad-94cf-d3bca97f1d8f",
         "name": "R. Cherki",
         "rating": 81,
         "position": "RW",
@@ -6262,7 +6262,7 @@
         }
     },
     {
-        "id": "d4afcd8f-9111-4be4-b527-68c402b0b02e",
+        "id": "ad21cc88-3748-47aa-899f-e6df86984a17",
         "name": "R. Andrich",
         "rating": 81,
         "position": "CDM",
@@ -6284,7 +6284,7 @@
         }
     },
     {
-        "id": "12ffdbe4-9b35-495c-9e1d-9fcbc49243a2",
+        "id": "e4955f07-accd-4a9d-98b3-c855c0cc4fbd",
         "name": "M. de Roon",
         "rating": 81,
         "position": "CM",
@@ -6305,7 +6305,7 @@
         }
     },
     {
-        "id": "4c891600-fd34-4d51-b740-0e8d2e087e42",
+        "id": "47635c33-b26a-47d5-9f73-d0d0a7e621e0",
         "name": "Brais Méndez",
         "rating": 81,
         "position": "CM",
@@ -6327,7 +6327,7 @@
         }
     },
     {
-        "id": "15f1be71-fc8f-4249-b87a-18de1346837a",
+        "id": "40e62fd8-fd81-4e98-9946-16818ba343d7",
         "name": "F. Kostić",
         "rating": 81,
         "position": "LM",
@@ -6349,7 +6349,7 @@
         }
     },
     {
-        "id": "40714858-cee5-456a-b397-b4c3e5ffb7e2",
+        "id": "3ed3bb2b-e5d2-4b91-aec1-b2a356d56e25",
         "name": "K. Trapp",
         "rating": 81,
         "position": "GK",
@@ -6368,7 +6368,7 @@
         }
     },
     {
-        "id": "413acfd9-0721-4d5f-af7f-0b4ce6546d6d",
+        "id": "0427335d-a5e0-4de9-aa57-b6d0536973a0",
         "name": "Raíllo",
         "rating": 81,
         "position": "CB",
@@ -6387,7 +6387,7 @@
         }
     },
     {
-        "id": "7eb99d6b-4be1-46fd-b38a-8dade62768bd",
+        "id": "0079a073-1e10-4828-a9a1-ebe5b935b310",
         "name": "David Neres",
         "rating": 81,
         "position": "LW",
@@ -6408,7 +6408,7 @@
         }
     },
     {
-        "id": "32ab5e2f-b3ea-46b5-9cf8-23f5b30e671e",
+        "id": "36bdbdd6-b879-40fd-bda2-cf690f7271fa",
         "name": "M. Depay",
         "rating": 81,
         "position": "ST",
@@ -6430,7 +6430,7 @@
         }
     },
     {
-        "id": "c5627d55-e7c1-4beb-91d6-80b76b7b518b",
+        "id": "73a1fd6c-7e6d-4be2-b474-e2a8c895ca0f",
         "name": "D. Frattesi",
         "rating": 81,
         "position": "CM",
@@ -6449,7 +6449,7 @@
         }
     },
     {
-        "id": "6d941ca0-2fe3-4ed8-8884-10a034a8b9c6",
+        "id": "1d3fc7a0-80de-430f-8b80-5c563f7e8c9a",
         "name": "Anderson Talisca",
         "rating": 81,
         "position": "CAM",
@@ -6472,7 +6472,7 @@
         }
     },
     {
-        "id": "d8e5a709-6fb7-4735-ab42-94a95017b828",
+        "id": "3719d30c-0a7a-4003-aa37-bf54bda865cd",
         "name": "C. Baleba",
         "rating": 81,
         "position": "CDM",
@@ -6493,7 +6493,7 @@
         }
     },
     {
-        "id": "efa8be36-4e8d-4a0a-9403-94a30a7be8cb",
+        "id": "4b1d33cf-9c64-4c9c-a0ba-881a668515bd",
         "name": "David Soria",
         "rating": 81,
         "position": "GK",
@@ -6512,7 +6512,7 @@
         }
     },
     {
-        "id": "a5c7443a-6e0a-436a-84f9-f8045728dba9",
+        "id": "987b8912-65dd-4ae2-a959-502be773edc3",
         "name": "A. Kramarić",
         "rating": 81,
         "position": "CAM",
@@ -6533,7 +6533,7 @@
         }
     },
     {
-        "id": "4a86465e-879d-47d8-b301-2db30622ebe9",
+        "id": "05487db9-ea96-44c9-9d72-db6f3283b1c4",
         "name": "D. Henderson",
         "rating": 81,
         "position": "GK",
@@ -6552,7 +6552,7 @@
         }
     },
     {
-        "id": "d26f47c4-3ab1-465c-abef-327e60bb0371",
+        "id": "8c815ca2-d800-47b0-9cc2-01d83dd7ca7b",
         "name": "R. Kolo Muani",
         "rating": 81,
         "position": "ST",
@@ -6571,7 +6571,7 @@
         }
     },
     {
-        "id": "cd984e51-1497-40c3-84ad-5422326e8c5b",
+        "id": "3da5ed09-9d04-47f4-bb05-bf9ae48089a4",
         "name": "M. Icardi",
         "rating": 81,
         "position": "ST",
@@ -6590,7 +6590,7 @@
         }
     },
     {
-        "id": "79ce9100-500b-4de8-abc0-80619a58db58",
+        "id": "89a6c333-7812-4bb2-8529-259c0b15bad6",
         "name": "Galeno",
         "rating": 81,
         "position": "LM",
@@ -6611,7 +6611,7 @@
         }
     },
     {
-        "id": "331bb989-1eea-42e6-b1b7-f79d79a5661a",
+        "id": "ef62a30e-3c7e-48de-a519-de51b80d2712",
         "name": "F. Chiesa",
         "rating": 81,
         "position": "RM",
@@ -6634,7 +6634,7 @@
         }
     },
     {
-        "id": "49c9285d-041e-4610-98db-6b05d76044ce",
+        "id": "d792c062-49ec-4a70-a415-61228050535f",
         "name": "K. Thuram",
         "rating": 81,
         "position": "CM",
@@ -6655,7 +6655,7 @@
         }
     },
     {
-        "id": "3583ebd7-6caf-48b2-b334-8c48c34dbd14",
+        "id": "55059c93-6f94-4b6e-b4ec-1d277f772966",
         "name": "Lucas Perri",
         "rating": 81,
         "position": "GK",
@@ -6674,7 +6674,7 @@
         }
     },
     {
-        "id": "3f032a27-f6c5-4b12-8bd8-bae6dbe9690d",
+        "id": "df287859-bde5-424c-810b-93b5c4fa9427",
         "name": "M. Darmian",
         "rating": 81,
         "position": "RB",
@@ -6696,7 +6696,7 @@
         }
     },
     {
-        "id": "97d23d73-625c-4e82-8166-ded8805b6eec",
+        "id": "f49ccce3-3f52-47e0-a5f5-39b564cd5796",
         "name": "Rosival Dourado",
         "rating": 81,
         "position": "CDM",
@@ -6718,7 +6718,7 @@
         }
     },
     {
-        "id": "f4638c8f-88cd-4dc3-b10b-d554d1f325c0",
+        "id": "05d398f1-0ce5-4e93-97c0-b0738e5583f5",
         "name": "Antony",
         "rating": 81,
         "position": "RW",
@@ -6739,7 +6739,7 @@
         }
     },
     {
-        "id": "f6d92f41-7192-4d8d-8d80-1dad5654a7f4",
+        "id": "4973f606-563f-459b-92f5-342418d8696f",
         "name": "Dani Ceballos",
         "rating": 81,
         "position": "CM",
@@ -6760,7 +6760,7 @@
         }
     },
     {
-        "id": "756c170c-f063-4748-ba1a-7e197257b41e",
+        "id": "a1ac57e2-a554-4428-9a6a-939cdf26548f",
         "name": "R. Aït-Nouri",
         "rating": 81,
         "position": "LB",
@@ -6781,7 +6781,7 @@
         }
     },
     {
-        "id": "4abfb2c6-b549-4881-a2f9-db8e04ead26b",
+        "id": "c494ff61-0662-44d2-b36e-66b59c2309f2",
         "name": "Gabriel Martinelli",
         "rating": 81,
         "position": "LW",
@@ -6802,7 +6802,7 @@
         }
     },
     {
-        "id": "12bd4413-21ba-40d8-8d04-0cae4f76792c",
+        "id": "fc14847f-b357-4d89-9b30-1092a0eaea73",
         "name": "A. Elanga",
         "rating": 81,
         "position": "RW",
@@ -6823,7 +6823,7 @@
         }
     },
     {
-        "id": "4f143068-643f-4b89-9551-ff9e3248a074",
+        "id": "d9318320-c9b8-4cd9-9dd3-75aa45b708bd",
         "name": "W. Falcone",
         "rating": 81,
         "position": "GK",
@@ -6842,7 +6842,7 @@
         }
     },
     {
-        "id": "74d4097f-b6ae-459a-befc-de6d5ffdc3f0",
+        "id": "f9bbf67d-a73e-49ec-8e4d-73362b8b43b3",
         "name": "F. Mendy",
         "rating": 81,
         "position": "LB",
@@ -6863,7 +6863,7 @@
         }
     },
     {
-        "id": "96b9d293-940a-4953-922f-cb1572fd2679",
+        "id": "0c1371ac-6eb2-45ee-9b13-31d2d3730f40",
         "name": "D. Muñoz",
         "rating": 81,
         "position": "RB",
@@ -6884,7 +6884,7 @@
         }
     },
     {
-        "id": "73c53c88-0ac2-459d-8337-960d7b5b6d1c",
+        "id": "3e935d5b-9380-4fab-8666-3fa7647e25ec",
         "name": "N. Süle",
         "rating": 81,
         "position": "CB",
@@ -6906,7 +6906,7 @@
         }
     },
     {
-        "id": "167403d9-3931-4da5-9004-9aa7deb93545",
+        "id": "e15002ee-311c-4f18-8f19-1757a8f71844",
         "name": "M. Di Gregorio",
         "rating": 81,
         "position": "GK",
@@ -6925,7 +6925,7 @@
         }
     },
     {
-        "id": "e440307a-5ca1-4221-a12a-a4420fa08582",
+        "id": "7787db57-e940-423b-a0af-476af7d743df",
         "name": "M. Simakan",
         "rating": 81,
         "position": "CB",
@@ -6946,7 +6946,7 @@
         }
     },
     {
-        "id": "d010ec6c-2b27-44ac-a81e-66dc96de27b3",
+        "id": "2ffe16e9-ee05-4a19-b02b-789d99bb5fd4",
         "name": "N. Amiri",
         "rating": 81,
         "position": "CM",
@@ -6967,7 +6967,7 @@
         }
     },
     {
-        "id": "b54c35d2-96af-41cc-a84b-d43f97ce0cc9",
+        "id": "b4735f47-5696-4de5-bf8e-2bd2fb5c8130",
         "name": "Morata",
         "rating": 81,
         "position": "ST",
@@ -6988,7 +6988,7 @@
         }
     },
     {
-        "id": "8f4a9e2f-6f32-4f88-a3af-f1a0dbeaac08",
+        "id": "6abadf42-e22e-47f1-b2d3-c407f959a183",
         "name": "Carlos Augusto",
         "rating": 81,
         "position": "LB",
@@ -7010,7 +7010,7 @@
         }
     },
     {
-        "id": "b94fd6be-e96c-4289-8b5b-e7fb7eb7ae81",
+        "id": "d926860b-842b-4179-a24f-4c4294889e14",
         "name": "F. Tomori",
         "rating": 81,
         "position": "CB",
@@ -7029,7 +7029,7 @@
         }
     },
     {
-        "id": "b8e70b14-6c2d-4112-aa5a-0167997990b1",
+        "id": "a9fc7a72-4b87-4db5-a517-1157ecc3fafb",
         "name": "N. Pope",
         "rating": 81,
         "position": "GK",
@@ -7048,7 +7048,7 @@
         }
     },
     {
-        "id": "fb70bf16-731d-45ec-aa51-3a04bc8afd8c",
+        "id": "ec55667c-353a-4d18-802d-d4e227b5514f",
         "name": "Rui Silva",
         "rating": 81,
         "position": "GK",
@@ -7067,7 +7067,7 @@
         }
     },
     {
-        "id": "7b499ed2-e18e-4bd3-ae79-78b00e33961c",
+        "id": "54a2652b-2e90-412f-b947-36bf24427f32",
         "name": "S. Banza",
         "rating": 81,
         "position": "ST",
@@ -7086,7 +7086,7 @@
         }
     },
     {
-        "id": "a597d793-6dcc-4b03-ae91-36940675432b",
+        "id": "504d81ac-380d-49cd-bce4-d811936566d0",
         "name": "G. Simeone",
         "rating": 81,
         "position": "RM",
@@ -7109,7 +7109,7 @@
         }
     },
     {
-        "id": "a2a74ab6-5846-4f16-9055-b50c8c359873",
+        "id": "a1713b70-eec0-4584-8f1c-e94a85a3b209",
         "name": "I. Toney",
         "rating": 81,
         "position": "ST",
@@ -7128,7 +7128,7 @@
         }
     },
     {
-        "id": "ec0fc155-20c2-4242-94e9-e714e3054776",
+        "id": "78a4a6db-a815-4132-8af8-bf176d776e64",
         "name": "M. Škriniar",
         "rating": 81,
         "position": "CB",
@@ -7147,7 +7147,7 @@
         }
     },
     {
-        "id": "503b47f9-83b4-4ef5-8e2f-607a8a61e0ce",
+        "id": "5be093ea-074e-4def-905b-fb2b2040398c",
         "name": "Ricardo Horta",
         "rating": 81,
         "position": "CAM",
@@ -7170,7 +7170,7 @@
         }
     },
     {
-        "id": "7e75a3af-fcf1-437c-b52d-2ceaea658554",
+        "id": "0bf26cbb-f706-449c-941c-b847fc414d2b",
         "name": "M. Politano",
         "rating": 81,
         "position": "RW",
@@ -7191,7 +7191,7 @@
         }
     },
     {
-        "id": "865fbed5-cf61-4780-a8ea-314213ec1de0",
+        "id": "acd8f05c-7c11-4735-9d51-4469ecb54788",
         "name": "Miguel Gutiérrez",
         "rating": 81,
         "position": "LB",
@@ -7212,7 +7212,7 @@
         }
     },
     {
-        "id": "5436734d-a225-42da-b07d-476b20fb3841",
+        "id": "79629882-2336-434f-9a7f-e6a1d93300b4",
         "name": "Koke",
         "rating": 81,
         "position": "CM",
@@ -7233,7 +7233,7 @@
         }
     },
     {
-        "id": "e2e4b896-2ff8-4a11-bd0d-e00e39219ce9",
+        "id": "c3985ba7-45fa-4cdd-affc-e15959ba5982",
         "name": "A. Güler",
         "rating": 81,
         "position": "RM",
@@ -7255,7 +7255,7 @@
         }
     },
     {
-        "id": "315545ca-673e-4b36-be14-de3b906b2f57",
+        "id": "65cac9a8-2490-47c0-a769-0e9ec3d5b1bb",
         "name": "Y. Herrera",
         "rating": 81,
         "position": "CM",
@@ -7277,7 +7277,7 @@
         }
     },
     {
-        "id": "eaa2d8e1-9fe1-481e-a296-3cb97616e633",
+        "id": "df26ed9f-81e5-4198-a921-20bb0ea1702e",
         "name": "L. Martínez",
         "rating": 81,
         "position": "CB",
@@ -7296,7 +7296,7 @@
         }
     },
     {
-        "id": "769cf0ac-e0a5-4507-9a20-72e4df5229ff",
+        "id": "018a2201-0292-4d21-920b-1574451b00db",
         "name": "N. Aguerd",
         "rating": 81,
         "position": "CB",
@@ -7315,7 +7315,7 @@
         }
     },
     {
-        "id": "3bf1d510-38c1-4e5b-8ecd-f23f0e8ae817",
+        "id": "ee2ff196-9c29-406c-8c5b-9bd370fd1e36",
         "name": "C. Nkunku",
         "rating": 81,
         "position": "CAM",
@@ -7338,7 +7338,7 @@
         }
     },
     {
-        "id": "9b224abe-2513-41cb-8f03-835577eaa31f",
+        "id": "c0576ee2-8f87-4728-95b9-454b4a4ff59c",
         "name": "Gonçalo Inácio",
         "rating": 81,
         "position": "CB",
@@ -7357,7 +7357,7 @@
         }
     },
     {
-        "id": "ee915a0f-4a16-41e1-bb77-ff2c0293243c",
+        "id": "33bc7996-6e71-4ad2-9afb-6c8d3b6374fd",
         "name": "Danilo Pereira",
         "rating": 81,
         "position": "CB",
@@ -7376,7 +7376,7 @@
         }
     },
     {
-        "id": "1b91e6ab-087b-452d-a663-2e6988740872",
+        "id": "476a18a8-6aef-483f-a175-974f04565b6e",
         "name": "L. Hrádecký",
         "rating": 81,
         "position": "GK",
@@ -7395,7 +7395,7 @@
         }
     },
     {
-        "id": "ffcd8079-c622-4b61-a648-a6103b60b58f",
+        "id": "707607be-8568-4164-b866-8b17eb250059",
         "name": "Gayà",
         "rating": 81,
         "position": "LB",
@@ -7416,7 +7416,7 @@
         }
     },
     {
-        "id": "ed04c13c-32d6-4f48-83e2-5f870e23ae02",
+        "id": "918dbb45-2502-43c8-bc7b-c24b22afc843",
         "name": "Johnny Cardoso",
         "rating": 81,
         "position": "CDM",
@@ -7437,7 +7437,7 @@
         }
     },
     {
-        "id": "703aead9-7b98-4590-b68e-759ed209ae69",
+        "id": "4b7569b2-2359-410c-8e03-7d596067886b",
         "name": "T. Kleindienst",
         "rating": 81,
         "position": "ST",
@@ -7456,7 +7456,7 @@
         }
     },
     {
-        "id": "cdc27115-0a15-4bc3-bcbe-9fc3416d25d4",
+        "id": "17afb0f1-0342-48a3-96d9-b7af381132a4",
         "name": "V. Boniface",
         "rating": 81,
         "position": "ST",
@@ -7475,7 +7475,7 @@
         }
     },
     {
-        "id": "cc670e8f-67a4-4a8c-bab1-dc33082d32f6",
+        "id": "ca3a1200-49cc-4372-8987-04edcecb9978",
         "name": "E. Džeko",
         "rating": 81,
         "position": "ST",
@@ -7494,7 +7494,7 @@
         }
     },
     {
-        "id": "ad204def-ec3c-4282-b4b5-c19a4001d5dc",
+        "id": "7d03e95d-f045-44b7-9d5b-1341d2fa10f8",
         "name": "Welington Dano",
         "rating": 81,
         "position": "LB",
@@ -7516,7 +7516,7 @@
         }
     },
     {
-        "id": "df7213d8-0f2d-4b66-a9cb-1d01c8e07cff",
+        "id": "198472eb-a68a-44e0-aeae-7e230a4db27c",
         "name": "A. Lunin",
         "rating": 81,
         "position": "GK",
@@ -7535,7 +7535,7 @@
         }
     },
     {
-        "id": "5d3308c7-03fb-45c7-b50f-60d42301d44d",
+        "id": "8882e61a-ec8c-4849-9504-117278d48bf9",
         "name": "J. Murphy",
         "rating": 81,
         "position": "RW",
@@ -7556,7 +7556,7 @@
         }
     },
     {
-        "id": "76bb2c6c-ef92-40f3-8a6f-1ff13adcccaf",
+        "id": "d2a28154-6d35-40d6-aa54-a13edffa4c0a",
         "name": "Gerard Moreno",
         "rating": 81,
         "position": "ST",
@@ -7578,7 +7578,7 @@
         }
     },
     {
-        "id": "389aee5a-07e0-4906-9406-3f97553e0a30",
+        "id": "3fd4d72f-eec5-4bf6-bbf8-f845ed5b1ab2",
         "name": "Y. Fofana",
         "rating": 81,
         "position": "CDM",
@@ -7599,7 +7599,7 @@
         }
     },
     {
-        "id": "e7335919-9339-42a0-9c30-262cf0903157",
+        "id": "3dcd7778-e4b3-4fc6-9b55-16f37a06139e",
         "name": "Oswaldinato",
         "rating": 81,
         "position": "ST",
@@ -7618,7 +7618,7 @@
         }
     },
     {
-        "id": "5f5394bf-e672-4618-86f6-87ba64f3b926",
+        "id": "3a39317f-d422-4ff5-83c1-72bda0c3939c",
         "name": "E. Ndicka",
         "rating": 81,
         "position": "CB",
@@ -7637,7 +7637,7 @@
         }
     },
     {
-        "id": "c79f17c6-cc1b-43d8-a1a0-767e12d52ace",
+        "id": "07e445d3-95e5-46f9-814d-1c36b13d93f9",
         "name": "P. Aubameyang",
         "rating": 81,
         "position": "ST",
@@ -7656,7 +7656,7 @@
         }
     },
     {
-        "id": "87d3e8d9-644b-4bfb-8fad-fe6c17800e0a",
+        "id": "cab13f98-efc9-4e4f-9b5c-fb8059ab5706",
         "name": "A. Nübel",
         "rating": 81,
         "position": "GK",
@@ -7675,7 +7675,7 @@
         }
     },
     {
-        "id": "ae6c9d18-b3cf-463b-8af7-bdfdbadfe1a8",
+        "id": "09228e2f-d0f8-40aa-a667-8d73af0a599b",
         "name": "Andrey Santos",
         "rating": 80,
         "position": "CM",
@@ -7696,7 +7696,7 @@
         }
     },
     {
-        "id": "c7b933a5-4f04-44d2-b572-45ac2fb1c244",
+        "id": "b2a71345-cc26-4fa1-a924-bf7c9f91612c",
         "name": "C. Jones",
         "rating": 80,
         "position": "CAM",
@@ -7718,7 +7718,7 @@
         }
     },
     {
-        "id": "01c6714c-0eec-4354-80b3-285c5c3bf4c6",
+        "id": "c4745f66-a0fb-4194-b2ac-15fcfe75b96f",
         "name": "M. Pašalić",
         "rating": 80,
         "position": "CM",
@@ -7739,7 +7739,7 @@
         }
     },
     {
-        "id": "7fa1d7f7-bc7d-417a-8392-5b4fb763109f",
+        "id": "cd510e2f-9337-43c1-a78d-485d4092c478",
         "name": "Ruiz de Galarreta",
         "rating": 80,
         "position": "CDM",
@@ -7760,7 +7760,7 @@
         }
     },
     {
-        "id": "2832e1b1-e673-4509-a069-15dc31f198b4",
+        "id": "c8bf2d50-9c56-40fd-9c9d-307d5ef4da72",
         "name": "A. Laurienté",
         "rating": 80,
         "position": "LW",
@@ -7781,7 +7781,7 @@
         }
     },
     {
-        "id": "1c837ae3-3a50-469e-bc13-9660161ca4d9",
+        "id": "e5c23e0c-c3eb-47d0-8c09-c6b4f772961c",
         "name": "Marco Asensio",
         "rating": 80,
         "position": "RW",
@@ -7804,7 +7804,7 @@
         }
     },
     {
-        "id": "26f662ed-a1c8-4157-afc3-6fecec22fc8c",
+        "id": "2a4eb61b-e1b7-431f-ae15-8ef83fb60477",
         "name": "E. Demirović",
         "rating": 80,
         "position": "ST",
@@ -7823,7 +7823,7 @@
         }
     },
     {
-        "id": "41c536f6-75ea-437e-b5c2-7c4becce0c46",
+        "id": "9bf9c582-c83d-4f21-993d-db08df768039",
         "name": "A. Christensen",
         "rating": 80,
         "position": "CB",
@@ -7844,7 +7844,7 @@
         }
     },
     {
-        "id": "89ca3c9c-53be-4aae-b3b9-cf9e19d82341",
+        "id": "cfe94bed-a9ea-4a13-a315-bf8c8b6e96f7",
         "name": "O. Kossounou",
         "rating": 80,
         "position": "CB",
@@ -7863,7 +7863,7 @@
         }
     },
     {
-        "id": "6f29a954-f110-4109-91be-75b3a584aeda",
+        "id": "84ee7858-b0a8-4a37-84fe-d8296d7d5491",
         "name": "X. Schlager",
         "rating": 80,
         "position": "CDM",
@@ -7884,7 +7884,7 @@
         }
     },
     {
-        "id": "9a383762-3a83-4171-9086-27dfd71c568f",
+        "id": "48dd5de0-063b-46e6-b552-95a0c07e4419",
         "name": "L. Colwill",
         "rating": 80,
         "position": "CB",
@@ -7903,7 +7903,7 @@
         }
     },
     {
-        "id": "5fd2bdf2-8dbf-4938-bde6-0715e47b6bad",
+        "id": "31bc0310-0ecb-4586-b490-dcce64a00225",
         "name": "Casemiro",
         "rating": 80,
         "position": "CDM",
@@ -7924,7 +7924,7 @@
         }
     },
     {
-        "id": "bf5ce395-5e55-49de-8b34-91889fbf7390",
+        "id": "1a92e358-b354-47d7-9892-a8dff19bd341",
         "name": "J. Grealish",
         "rating": 80,
         "position": "LW",
@@ -7945,7 +7945,7 @@
         }
     },
     {
-        "id": "9841e504-a516-444e-9bd3-31905108207c",
+        "id": "9b44aedd-9357-49eb-9761-3cf65b3e813f",
         "name": "K. Fortounis",
         "rating": 80,
         "position": "CAM",
@@ -7968,7 +7968,7 @@
         }
     },
     {
-        "id": "bbcee84a-9717-4bff-bc65-8d197d297765",
+        "id": "0d95cf56-c957-480f-8f84-b161e3ba29a9",
         "name": "C. Lenglet",
         "rating": 80,
         "position": "CB",
@@ -7987,7 +7987,7 @@
         }
     },
     {
-        "id": "641e251a-258f-4b2c-9d50-099e4decced7",
+        "id": "cc37cc7e-9d2a-412c-b4e3-eebb59d1d704",
         "name": "O. Aina",
         "rating": 80,
         "position": "RB",
@@ -8009,7 +8009,7 @@
         }
     },
     {
-        "id": "fd6b2cda-2557-4cd1-8e3d-49b3f6143ac6",
+        "id": "09139f48-83f3-4f25-9d75-e344988d128f",
         "name": "J. van Hecke",
         "rating": 80,
         "position": "CB",
@@ -8028,7 +8028,7 @@
         }
     },
     {
-        "id": "ea157bbf-f49d-4741-97c0-d9cee7fd9cb1",
+        "id": "d8cbdf28-8aeb-489b-9165-46d8b88f3ba1",
         "name": "Alexsandro",
         "rating": 80,
         "position": "CB",
@@ -8047,7 +8047,7 @@
         }
     },
     {
-        "id": "5a60566f-aef1-484a-b0b0-04ce5498d453",
+        "id": "a9f7c260-c0ac-4d3b-909f-6352979ee619",
         "name": "V. Grifo",
         "rating": 80,
         "position": "LM",
@@ -8069,7 +8069,7 @@
         }
     },
     {
-        "id": "2fcca862-30cd-4df0-be0c-5064e5443b1a",
+        "id": "00cc21b8-c91c-4795-b7bf-57d50a280e35",
         "name": "D. Udogie",
         "rating": 80,
         "position": "LB",
@@ -8088,7 +8088,7 @@
         }
     },
     {
-        "id": "30c5f9fb-3bdf-4106-9020-8bf8b1077298",
+        "id": "e3a8b5b1-8b47-455e-b91b-fa810efd4956",
         "name": "Florentino",
         "rating": 80,
         "position": "CDM",
@@ -8110,7 +8110,7 @@
         }
     },
     {
-        "id": "3ef56ec7-2d96-4d0c-84bb-85bd74e15a00",
+        "id": "efdc5c35-d3cd-4e93-a987-95e7c92c223a",
         "name": "Diego Llorente",
         "rating": 80,
         "position": "CB",
@@ -8129,7 +8129,7 @@
         }
     },
     {
-        "id": "d8631e4d-4150-4491-ae62-7adc4d251061",
+        "id": "f2a8a4e9-8ce8-41f9-b2f0-23ad3ca5f0b5",
         "name": "C. Lukeba",
         "rating": 80,
         "position": "CB",
@@ -8150,7 +8150,7 @@
         }
     },
     {
-        "id": "86ddb972-0c9e-4c6c-8691-a7c7111ea9fe",
+        "id": "500238bc-41a6-4620-be1e-45f526628dde",
         "name": "Borja Iglesias",
         "rating": 80,
         "position": "ST",
@@ -8169,7 +8169,7 @@
         }
     },
     {
-        "id": "76e2d988-7c58-4bf5-946d-823c0280a681",
+        "id": "060178a0-1189-403e-a717-d07bbb1f0f15",
         "name": "N. Jackson",
         "rating": 80,
         "position": "ST",
@@ -8188,7 +8188,7 @@
         }
     },
     {
-        "id": "8246696b-33a6-4b42-9f40-2a986552879a",
+        "id": "9855aff1-940a-4b5b-981a-36cc293403b0",
         "name": "Tony Abranjes",
         "rating": 80,
         "position": "CB",
@@ -8207,7 +8207,7 @@
         }
     },
     {
-        "id": "9ae1760f-68f2-40cd-97d7-41eb8f5a9f3c",
+        "id": "369119f1-f77b-4a41-82e6-7ba26ad60e00",
         "name": "F. Honorat",
         "rating": 80,
         "position": "RM",
@@ -8229,7 +8229,7 @@
         }
     },
     {
-        "id": "da93c5fe-234e-440f-97dc-9b97d7fb9842",
+        "id": "e6f4a8da-318d-44f5-a9b2-324249bf1da9",
         "name": "J. Schouten",
         "rating": 80,
         "position": "CDM",
@@ -8251,7 +8251,7 @@
         }
     },
     {
-        "id": "91703570-4cf3-4bf9-9b8b-b527e7ef9dea",
+        "id": "7b15593b-032b-4549-b260-52f13067af60",
         "name": "P. Rajković",
         "rating": 80,
         "position": "GK",
@@ -8270,7 +8270,7 @@
         }
     },
     {
-        "id": "d055703d-77fa-4ddf-9c4e-272bc33616a3",
+        "id": "b2db50b8-79ba-4ec1-9a63-6f90680acc5b",
         "name": "Bento",
         "rating": 80,
         "position": "GK",
@@ -8289,7 +8289,7 @@
         }
     },
     {
-        "id": "58435e3a-5f4b-41fb-af2e-35d5e22f9b87",
+        "id": "19ded976-c930-4aaa-804e-a8a5c93bee98",
         "name": "A. Wan-Bissaka",
         "rating": 80,
         "position": "RB",
@@ -8310,7 +8310,7 @@
         }
     },
     {
-        "id": "505ed5ba-5417-4a2e-8ebc-1f2dfc3b6105",
+        "id": "ef02a9f4-48b5-4e45-a14d-4a68c899885c",
         "name": "L. Pellegrini",
         "rating": 80,
         "position": "CAM",
@@ -8331,7 +8331,7 @@
         }
     },
     {
-        "id": "d605293b-f3c9-40b2-8847-7a218e2b6784",
+        "id": "cd489dad-98ec-4bfa-877e-93c71ce36358",
         "name": "M. Sabitzer",
         "rating": 80,
         "position": "CDM",
@@ -8352,7 +8352,7 @@
         }
     },
     {
-        "id": "42d07c32-e9ee-4812-81b5-7cf9af9b35bd",
+        "id": "0870f9a7-3fbb-45f4-be60-6a5ba3118a84",
         "name": "L. Digne",
         "rating": 80,
         "position": "LB",
@@ -8373,7 +8373,7 @@
         }
     },
     {
-        "id": "704b4e16-7217-4366-82c5-0581407faf69",
+        "id": "64ba2c8a-82e8-4b8b-a37d-aa059b12c49d",
         "name": "N. Madueke",
         "rating": 80,
         "position": "RW",
@@ -8394,7 +8394,7 @@
         }
     },
     {
-        "id": "e01bceb3-f327-43fb-91d9-ae1daa630f04",
+        "id": "2ccfb270-9041-4f29-b06c-95a012f2ff6f",
         "name": "Yeremy Pino",
         "rating": 80,
         "position": "RM",
@@ -8417,7 +8417,7 @@
         }
     },
     {
-        "id": "d4b89711-2007-4405-bc61-424cfb230cac",
+        "id": "6885c152-45f7-40e8-a3a0-295468a7fefd",
         "name": "A. Onana",
         "rating": 80,
         "position": "GK",
@@ -8436,7 +8436,7 @@
         }
     },
     {
-        "id": "da52e4de-6684-4e47-b5f3-208b80cff7e5",
+        "id": "1f72297c-42f2-4f0c-b509-497823d9a632",
         "name": "S. Chukwueze",
         "rating": 80,
         "position": "RM",
@@ -8457,7 +8457,7 @@
         }
     },
     {
-        "id": "eb7eea7f-0d88-4bf7-9b75-56ec10c1ff51",
+        "id": "d119afd0-ec16-44c1-a6a2-63ec160aa273",
         "name": "A. Semenyo",
         "rating": 80,
         "position": "RM",
@@ -8479,7 +8479,7 @@
         }
     },
     {
-        "id": "48fa6d77-2d24-4a81-bcfe-f2f79961a1f6",
+        "id": "5bcfe3ff-192d-4448-8e00-29f1e419ce8f",
         "name": "I. Bennacer",
         "rating": 80,
         "position": "CDM",
@@ -8500,7 +8500,7 @@
         }
     },
     {
-        "id": "b79a945e-7394-4665-ae18-41af52251d98",
+        "id": "5ce3a624-39f6-4f31-bc27-a41bcae28ca4",
         "name": "B. Yılmaz",
         "rating": 80,
         "position": "LM",
@@ -8522,7 +8522,7 @@
         }
     },
     {
-        "id": "76de5968-6e42-4566-a5a1-e40fa844fc85",
+        "id": "67533dd5-b0af-41ed-bcd8-ae0e9d4b4d57",
         "name": "Q. Timber",
         "rating": 80,
         "position": "CM",
@@ -8544,7 +8544,7 @@
         }
     },
     {
-        "id": "0b7f96ea-2763-447c-882b-0cb67e6a66ab",
+        "id": "d0a6a385-f850-4e62-96a1-0e6c60f7688b",
         "name": "Héniton Pires",
         "rating": 80,
         "position": "GK",
@@ -8563,7 +8563,7 @@
         }
     },
     {
-        "id": "b2c69415-d0d9-41fb-91b2-ec1bdea609c4",
+        "id": "887a7c48-8b3e-4aea-b66b-128fda497feb",
         "name": "R. Guerreiro",
         "rating": 80,
         "position": "LB",
@@ -8586,7 +8586,7 @@
         }
     },
     {
-        "id": "780d078c-74d7-4664-a193-3fd0e1f3e8ba",
+        "id": "58a68a99-94be-4862-bc8f-fb8b7cd26e9d",
         "name": "Douglas Luiz",
         "rating": 80,
         "position": "CM",
@@ -8607,7 +8607,7 @@
         }
     },
     {
-        "id": "430b8f0e-72f0-4b1d-a892-1d9a2e50647a",
+        "id": "015c162c-8667-4849-8e76-d430108b60dc",
         "name": "P. Groß",
         "rating": 80,
         "position": "CDM",
@@ -8628,7 +8628,7 @@
         }
     },
     {
-        "id": "e3244d82-41b0-48f8-8b6a-1490c062d3ed",
+        "id": "3c029382-7567-4215-876e-81a3d3ccaac4",
         "name": "M. Arambarri",
         "rating": 80,
         "position": "CM",
@@ -8649,7 +8649,7 @@
         }
     },
     {
-        "id": "0c50593e-e363-4fa6-af66-21a7ffc3fb5a",
+        "id": "35d6c179-fc4b-42f9-b145-b4262cefcfa9",
         "name": "R. Loftus-Cheek",
         "rating": 80,
         "position": "CM",
@@ -8670,7 +8670,7 @@
         }
     },
     {
-        "id": "4d249a34-740b-4482-bb3b-67b068c9ae45",
+        "id": "8589f88f-9515-4fe9-86c0-4245451e591c",
         "name": "J. Tarkowski",
         "rating": 80,
         "position": "CB",
@@ -8689,7 +8689,7 @@
         }
     },
     {
-        "id": "cdedd213-367f-495f-8acd-b94918ac1760",
+        "id": "c3e67528-fd84-447d-928e-ba70ad12c11a",
         "name": "M. De Cuyper",
         "rating": 80,
         "position": "LB",
@@ -8711,7 +8711,7 @@
         }
     },
     {
-        "id": "ea4dfd3b-040f-4114-bdbf-5ae670bde2ea",
+        "id": "8f2033cb-d506-4bc2-89c4-1d4cf10d6c92",
         "name": "Fred",
         "rating": 80,
         "position": "CM",
@@ -8733,7 +8733,7 @@
         }
     },
     {
-        "id": "e2d8eeef-8966-4f8c-b49e-689630a4c0f3",
+        "id": "a6e6bb05-a1ce-43d1-8410-2acf0692a14f",
         "name": "Fermín",
         "rating": 80,
         "position": "CAM",
@@ -8756,7 +8756,7 @@
         }
     },
     {
-        "id": "c4ca5308-74fa-4f79-a9fd-972e7f2e4031",
+        "id": "0d56ee40-5617-4add-abb0-799c42ea32eb",
         "name": "D. Solanke",
         "rating": 80,
         "position": "ST",
@@ -8775,7 +8775,7 @@
         }
     },
     {
-        "id": "f2d953ef-4ea6-4718-ab36-b0b8aac749c2",
+        "id": "32c70b63-3edd-4e00-b9ee-5c0f599e30d9",
         "name": "M. Amoura",
         "rating": 80,
         "position": "ST",
@@ -8798,7 +8798,7 @@
         }
     },
     {
-        "id": "5e90e854-ad41-4e0a-ae6c-5f63900fa046",
+        "id": "445eed4c-382e-4fc9-9289-5848ce8eb62d",
         "name": "K. Aktürkoğlu",
         "rating": 80,
         "position": "LW",
@@ -8819,7 +8819,7 @@
         }
     },
     {
-        "id": "97f4d739-463d-43f1-b815-3c9d5072c5c7",
+        "id": "12d451fc-0dff-4f18-b808-6b3eb6cd6216",
         "name": "Gonçalo Ramos",
         "rating": 80,
         "position": "ST",
@@ -8838,7 +8838,7 @@
         }
     },
     {
-        "id": "9ce694ed-9b78-4383-aeb3-497b8160e459",
+        "id": "86ba3c19-9cc0-447c-9100-298f3164636f",
         "name": "Heberto Gaúcho",
         "rating": 80,
         "position": "CB",
@@ -8859,7 +8859,7 @@
         }
     },
     {
-        "id": "edbeb01b-0b4f-4f0c-af71-0582936062ad",
+        "id": "31177619-7a80-4878-b86a-76bfe8a5bd1d",
         "name": "Đ. Petrović",
         "rating": 80,
         "position": "GK",
@@ -8878,7 +8878,7 @@
         }
     },
     {
-        "id": "22598d45-341f-4a2d-a036-972362f7730f",
+        "id": "ebd1960d-9712-4add-bfa4-c9ebef789834",
         "name": "J. Sancho",
         "rating": 80,
         "position": "LM",
@@ -8900,7 +8900,7 @@
         }
     },
     {
-        "id": "55082ed6-a169-4736-b966-1e9359e774b1",
+        "id": "5ac949f1-db67-4523-a895-06a879e4a347",
         "name": "B. André",
         "rating": 80,
         "position": "CDM",
@@ -8921,7 +8921,7 @@
         }
     },
     {
-        "id": "21667203-9531-4511-baa3-9697921ed4cd",
+        "id": "56f1c486-de3b-4c7f-bc72-5c3aecca7473",
         "name": "Álvaro García",
         "rating": 80,
         "position": "LM",
@@ -8942,7 +8942,7 @@
         }
     },
     {
-        "id": "2497aa9d-fbc3-49fb-9305-358fed0563ac",
+        "id": "c91332f3-132d-46e5-aea3-1ace0ab7a0bd",
         "name": "B. Cristante",
         "rating": 80,
         "position": "CM",
@@ -8963,7 +8963,7 @@
         }
     },
     {
-        "id": "3d3d84de-d468-4ef0-a052-49e9eb5b6953",
+        "id": "288048c8-19bc-438e-ad78-f1c02327b89e",
         "name": "F. Rønnow",
         "rating": 80,
         "position": "GK",
@@ -8982,7 +8982,7 @@
         }
     },
     {
-        "id": "c395180b-97bc-48e1-9d83-f1a6520db05a",
+        "id": "1c3df66c-5089-48c6-be3e-2529607ce3fd",
         "name": "U. Çakır",
         "rating": 80,
         "position": "GK",
@@ -9001,7 +9001,7 @@
         }
     },
     {
-        "id": "f63e4cc0-1dda-4728-bbd0-acac01fde5df",
+        "id": "a4c77363-1bfb-4612-9d46-aeff5cc775ef",
         "name": "Igor Paixão",
         "rating": 80,
         "position": "LM",
@@ -9022,7 +9022,7 @@
         }
     },
     {
-        "id": "c7d1f145-cc5e-4ac9-9af8-6e9a7746f4eb",
+        "id": "88b9c9e2-88e1-492b-ae6a-e09bb55501c9",
         "name": "R. Bentancur",
         "rating": 80,
         "position": "CDM",
@@ -9043,7 +9043,7 @@
         }
     },
     {
-        "id": "7e91070f-9537-4045-bd47-5f15398cc528",
+        "id": "9372485d-8426-4dd6-b11f-5537dba47644",
         "name": "L. Hall",
         "rating": 80,
         "position": "LB",
@@ -9062,7 +9062,7 @@
         }
     },
     {
-        "id": "78c3b7f3-fa91-4578-b945-1671ca4bac56",
+        "id": "36f70fb4-596b-4e45-8a80-d4614bcb51ac",
         "name": "P. Zieliński",
         "rating": 80,
         "position": "CM",
@@ -9081,7 +9081,7 @@
         }
     },
     {
-        "id": "a4f4fd33-6611-492f-833b-ee0425601dea",
+        "id": "86c34a71-67f3-4edf-b026-2abc670510a1",
         "name": "B. Samba",
         "rating": 80,
         "position": "GK",
@@ -9100,7 +9100,7 @@
         }
     },
     {
-        "id": "0fe70f6f-7852-4b34-bfa3-b8367476b054",
+        "id": "092f5b82-b803-41d3-84ca-096c70733fb9",
         "name": "Maikel Catarino",
         "rating": 80,
         "position": "RB",
@@ -9121,7 +9121,7 @@
         }
     },
     {
-        "id": "3c2897ed-6b68-495c-bdf7-a04d8c0fab1f",
+        "id": "ae56e61f-fcab-40a9-87c9-6dc18badfb4e",
         "name": "T. Müller",
         "rating": 80,
         "position": "CAM",
@@ -9143,7 +9143,7 @@
         }
     },
     {
-        "id": "0f1685d2-3d6a-409f-aa88-b44166fc15f9",
+        "id": "31d668c2-2413-48aa-8b3d-5f99cdcd9dbd",
         "name": "M. Rashford",
         "rating": 80,
         "position": "LM",
@@ -9165,7 +9165,7 @@
         }
     },
     {
-        "id": "dfc786c3-2373-4b46-a804-7fa079e23a07",
+        "id": "43f634ac-4f4e-46d3-9a49-ba9902abfc11",
         "name": "B. Leno",
         "rating": 80,
         "position": "GK",
@@ -9184,7 +9184,7 @@
         }
     },
     {
-        "id": "ef3aceb9-c2db-4faf-8f50-0d67c4067f70",
+        "id": "fe21b239-0882-4466-ad4a-b033dccea6f8",
         "name": "D. Undav",
         "rating": 80,
         "position": "ST",
@@ -9205,7 +9205,7 @@
         }
     },
     {
-        "id": "e7d57779-7805-43bf-af88-2605b1e35410",
+        "id": "f75d1342-2015-4169-93d7-ed1ecf28a21b",
         "name": "T. Livramento",
         "rating": 80,
         "position": "RB",
@@ -9227,7 +9227,7 @@
         }
     },
     {
-        "id": "6ffd1d9e-cba2-4947-9aab-fa07ff7bc413",
+        "id": "76566bd2-d1b0-4e15-a044-097a237e401f",
         "name": "Pedro Neto",
         "rating": 80,
         "position": "RM",
@@ -9250,7 +9250,7 @@
         }
     },
     {
-        "id": "b0460e50-a51a-4c25-8aa1-cdfac7459d2e",
+        "id": "36c33269-9ee2-4f87-92d9-f8119c082425",
         "name": "J. Quiñones",
         "rating": 80,
         "position": "ST",
@@ -9272,7 +9272,7 @@
         }
     },
     {
-        "id": "3b2e62ed-358d-4836-8b57-c510f8f5d690",
+        "id": "aeb04ccb-f8f1-4012-8552-d05c6fe8ed7e",
         "name": "O. Diomande",
         "rating": 80,
         "position": "CB",
@@ -9291,7 +9291,7 @@
         }
     },
     {
-        "id": "b4a3db58-b610-4285-941c-9502131b099d",
+        "id": "8b1588de-c9df-460c-9729-0771a1a78efa",
         "name": "C. Smalling",
         "rating": 80,
         "position": "CB",
@@ -9310,7 +9310,7 @@
         }
     },
     {
-        "id": "d4b54871-8a35-434d-bfe4-de96722c1951",
+        "id": "15c907f8-ab9a-4de1-b25b-e51d32397b52",
         "name": "É. Mendy",
         "rating": 80,
         "position": "GK",
@@ -9329,7 +9329,7 @@
         }
     },
     {
-        "id": "c4c7bedc-c2c4-43e9-97b2-7f6027fc83a6",
+        "id": "55e1b1d3-1ae0-4cd4-954b-0987eac1166d",
         "name": "Mario Hermoso",
         "rating": 80,
         "position": "CB",
@@ -9348,7 +9348,7 @@
         }
     },
     {
-        "id": "58797f99-0eee-44ad-9581-6352231e07b7",
+        "id": "36ef5563-a544-4f24-8cfc-bafeaaa0c0d7",
         "name": "D. Livaković",
         "rating": 80,
         "position": "GK",
@@ -9367,7 +9367,7 @@
         }
     },
     {
-        "id": "c625cc67-0cf2-42a2-87f9-3d639fa32e5b",
+        "id": "0910e08f-4153-4485-be25-a9e003149289",
         "name": "H. Maguire",
         "rating": 80,
         "position": "CB",
@@ -9386,7 +9386,7 @@
         }
     },
     {
-        "id": "a5a83d1a-9c74-4406-b362-248527ab7054",
+        "id": "4293021f-9348-4d25-b9f2-25192da713bb",
         "name": "E. Skhiri",
         "rating": 80,
         "position": "CDM",
@@ -9407,7 +9407,7 @@
         }
     },
     {
-        "id": "8a1c5904-4efd-4075-b896-4068c7920d3f",
+        "id": "cf5c505b-5e76-4d81-a898-f955b2559d1f",
         "name": "M. Damsgaard",
         "rating": 80,
         "position": "CAM",
@@ -9428,7 +9428,7 @@
         }
     },
     {
-        "id": "f8b93454-2782-4805-8e92-456049bbfc7e",
+        "id": "5a369439-5ee6-46e0-b57d-bdb9a04dd8fb",
         "name": "F. Gatti",
         "rating": 80,
         "position": "CB",
@@ -9447,7 +9447,7 @@
         }
     },
     {
-        "id": "b1512e31-2bc2-430f-9ef8-07cc92aa473d",
+        "id": "b0a954b5-7a8a-42fe-8da2-dd2ec22f001f",
         "name": "Riqui Puig",
         "rating": 80,
         "position": "CM",
@@ -9468,7 +9468,7 @@
         }
     },
     {
-        "id": "8ea91d70-067d-4fac-9759-9f8573eac6d0",
+        "id": "2d5c0794-702d-470d-a5c8-29d97b38108d",
         "name": "B. Henrichs",
         "rating": 80,
         "position": "RB",
@@ -9490,7 +9490,7 @@
         }
     },
     {
-        "id": "d290317f-9554-46f2-aac0-2eeb5c5424b4",
+        "id": "ceb21a4a-bedc-4d36-b29b-d7b35e9fa048",
         "name": "V. Castellanos",
         "rating": 80,
         "position": "ST",
@@ -9509,7 +9509,7 @@
         }
     },
     {
-        "id": "b4c01ac9-1299-4a00-9f00-e8a7ee9fb6cf",
+        "id": "99db37f8-b23d-4b1f-b7cd-1f8779384ae5",
         "name": "H. Barnes",
         "rating": 80,
         "position": "LW",
@@ -9530,7 +9530,7 @@
         }
     },
     {
-        "id": "bd82347a-48ee-425d-965e-7245fa643893",
+        "id": "75446cb2-79bb-4e86-9868-62960451d445",
         "name": "B. Šeško",
         "rating": 80,
         "position": "ST",
@@ -9549,7 +9549,7 @@
         }
     },
     {
-        "id": "cee8a49b-92ee-4df1-a67e-a8268f817704",
+        "id": "f9dcd6bd-cec3-484d-902d-2f33608d2a01",
         "name": "A. Trubin",
         "rating": 80,
         "position": "GK",
@@ -9568,7 +9568,7 @@
         }
     },
     {
-        "id": "a8603e50-42e5-41d1-8e5f-bfc16e472624",
+        "id": "5bf8cfd4-9f15-4699-aa28-ceb28b3ffd98",
         "name": "Sergio Busquets",
         "rating": 80,
         "position": "CDM",
@@ -9590,7 +9590,7 @@
         }
     },
     {
-        "id": "8b3b2877-0a99-46dd-aa35-570582967bae",
+        "id": "dba419d4-2262-4e0f-a7bf-cdc7bb2d2e73",
         "name": "C. Nørgaard",
         "rating": 80,
         "position": "CDM",
@@ -9611,7 +9611,7 @@
         }
     },
     {
-        "id": "6bfae5a0-ae9c-4d96-9039-ba10003e9bfb",
+        "id": "59773911-357b-44bd-8414-f36ca85cb63b",
         "name": "Pau Torres",
         "rating": 80,
         "position": "CB",
@@ -9630,7 +9630,7 @@
         }
     },
     {
-        "id": "c3944ab4-fb56-4767-91b5-bdab4c7475dc",
+        "id": "2b53530e-1a67-4a96-bd2e-61693c7f3960",
         "name": "Evanilson",
         "rating": 80,
         "position": "ST",
@@ -9649,7 +9649,7 @@
         }
     },
     {
-        "id": "75d8dd30-d544-4551-b952-092d34428f9b",
+        "id": "a4ef5cef-3057-4c12-882f-78eda0d64826",
         "name": "C. Tzolis",
         "rating": 80,
         "position": "LM",
@@ -9670,7 +9670,7 @@
         }
     },
     {
-        "id": "88e30471-4af5-4500-a433-e37a1f823948",
+        "id": "4a071d9c-0378-48e5-8f19-fd059c0ac207",
         "name": "Gabriel Sara",
         "rating": 80,
         "position": "CM",
@@ -9692,7 +9692,7 @@
         }
     },
     {
-        "id": "35bca7b9-e724-4690-96f4-541cbc840fb3",
+        "id": "463e187c-a2b9-4f51-9535-7823e6988a71",
         "name": "A. El Kaabi",
         "rating": 80,
         "position": "ST",
@@ -9711,7 +9711,7 @@
         }
     },
     {
-        "id": "108327df-233f-467b-9509-8fa41e8e0554",
+        "id": "f8d593e4-7565-4efa-a7db-5f34c3bde6df",
         "name": "F. Aursnes",
         "rating": 80,
         "position": "CM",
@@ -9734,7 +9734,7 @@
         }
     },
     {
-        "id": "32465f71-7dfd-4465-b419-75d63950fa86",
+        "id": "c2dc0903-ede8-4fff-a585-9ad632eedc7c",
         "name": "F. Kessié",
         "rating": 80,
         "position": "CDM",
@@ -9756,7 +9756,7 @@
         }
     },
     {
-        "id": "49463bca-5fab-4192-a6e1-698203bf74d9",
+        "id": "3d507192-06fb-45d5-9632-656556f164ef",
         "name": "W. Singo",
         "rating": 80,
         "position": "CB",
@@ -9777,7 +9777,7 @@
         }
     },
     {
-        "id": "325b3c3f-12a4-4836-b954-76eba1654e1a",
+        "id": "77f180b0-f45a-4760-bfea-e66eb7215976",
         "name": "E. Anderson",
         "rating": 80,
         "position": "CDM",
@@ -9798,7 +9798,7 @@
         }
     },
     {
-        "id": "8d8067a0-56f2-4f15-b73c-bc3455af4663",
+        "id": "f02eb127-9379-4751-95ec-8d0484050931",
         "name": "S. Bergwijn",
         "rating": 80,
         "position": "LM",
@@ -9819,7 +9819,7 @@
         }
     },
     {
-        "id": "3deeb400-4ce9-4bae-ba02-f2078102cbde",
+        "id": "4cd1d4fa-4bca-4c13-8fdd-694f6e982fe0",
         "name": "Gabriel Jesus",
         "rating": 80,
         "position": "ST",
@@ -9840,7 +9840,7 @@
         }
     },
     {
-        "id": "39851dd2-e16e-447b-96d4-7302b117fa07",
+        "id": "55a4a6f1-5107-4d2d-9c2a-5e83fb567471",
         "name": "N. Pépé",
         "rating": 80,
         "position": "RM",
@@ -9862,7 +9862,7 @@
         }
     },
     {
-        "id": "378a5521-d625-4a2f-be3e-22347872b9d4",
+        "id": "e5867711-a062-4aa9-9705-20ec26e151ba",
         "name": "B. Dia",
         "rating": 80,
         "position": "ST",
@@ -9883,7 +9883,7 @@
         }
     },
     {
-        "id": "7f02604b-2431-41f2-8875-603957ee827a",
+        "id": "83bd43e0-27dc-482e-87bb-95ec0c047f90",
         "name": "M. Kudus",
         "rating": 80,
         "position": "RW",
@@ -9906,7 +9906,7 @@
         }
     },
     {
-        "id": "3cfd8670-925e-4d86-9d8c-1fd076b015b8",
+        "id": "5db14c1a-9b45-4599-b24e-b7abe166610a",
         "name": "Álvaro Carreras",
         "rating": 80,
         "position": "LB",
@@ -9927,7 +9927,7 @@
         }
     },
     {
-        "id": "078625ff-e100-4379-a531-28d948a90a56",
+        "id": "5e9daf22-a00b-41da-855c-2f1ceb80b577",
         "name": "A. Theate",
         "rating": 80,
         "position": "CB",
@@ -9949,7 +9949,7 @@
         }
     },
     {
-        "id": "e961fe05-9cdd-4b1c-b51f-ba5b879d7bb6",
+        "id": "73689589-2015-4f10-8aa7-62ee6871699c",
         "name": "N. Lang",
         "rating": 80,
         "position": "LW",
@@ -9970,7 +9970,7 @@
         }
     },
     {
-        "id": "145e4704-f87f-418d-a305-6321ecbb8cd2",
+        "id": "6165170e-d4c4-4e7d-946f-11203b5aac95",
         "name": "P. Kalulu",
         "rating": 80,
         "position": "CB",
@@ -9991,7 +9991,7 @@
         }
     },
     {
-        "id": "cf2052bc-5efb-4f6e-a173-76f660de099b",
+        "id": "26560d12-6baa-4960-99e5-c327795f3505",
         "name": "Lucas Paquetá",
         "rating": 80,
         "position": "CM",
@@ -10013,7 +10013,7 @@
         }
     },
     {
-        "id": "b04d5e32-7451-4c0e-bd59-ab6b37b44286",
+        "id": "01c6b4a7-4e87-442c-a254-2b25ecf6a04a",
         "name": "K. Trippier",
         "rating": 80,
         "position": "RB",
@@ -10034,7 +10034,7 @@
         }
     },
     {
-        "id": "6df50093-86af-4077-8e07-58e8a82dd465",
+        "id": "bb0ffac5-b8ae-4e95-80e3-5f40d353eefe",
         "name": "J. Clauss",
         "rating": 80,
         "position": "RB",
@@ -10055,7 +10055,7 @@
         }
     },
     {
-        "id": "8d1a4fa3-9efe-42ed-9371-ea766fb3489b",
+        "id": "99396ae9-b083-40c5-851b-ad6915770fba",
         "name": "Mingueza",
         "rating": 80,
         "position": "RB",
@@ -10077,7 +10077,7 @@
         }
     },
     {
-        "id": "950f00bb-e2d2-45b2-ac45-3f8cdaba5279",
+        "id": "a6ce9585-c5e7-471d-9464-bc15959832c8",
         "name": "R. Gosens",
         "rating": 80,
         "position": "LB",
@@ -10098,7 +10098,7 @@
         }
     },
     {
-        "id": "c150086b-0e29-46b7-b59c-08bc30a91be0",
+        "id": "21a3705b-cf2e-4ed2-abe6-6dea73b543e4",
         "name": "W. Zaïre-Emery",
         "rating": 80,
         "position": "CM",
@@ -10120,7 +10120,7 @@
         }
     },
     {
-        "id": "eac9a638-12c3-4c90-ac9f-00ae12eb0c44",
+        "id": "dd9e0017-c955-4cad-b03b-01d90d24a079",
         "name": "G. Sudakov",
         "rating": 80,
         "position": "CAM",
@@ -10142,7 +10142,7 @@
         }
     },
     {
-        "id": "c524e10a-62f0-45e0-87ef-c435d9ebf61e",
+        "id": "ea7e1f76-4442-4ba0-a69f-ed06d966a431",
         "name": "M. Akliouche",
         "rating": 80,
         "position": "RM",
@@ -10164,7 +10164,7 @@
         }
     },
     {
-        "id": "5b4fffbe-b19d-4d2a-8054-222823a92a80",
+        "id": "8c132e27-58e8-4962-82b3-7f059596bf16",
         "name": "A. Bardakcı",
         "rating": 80,
         "position": "CB",
@@ -10186,7 +10186,7 @@
         }
     },
     {
-        "id": "a28b64f5-a918-4866-bde7-959894f15d5a",
+        "id": "07df49ff-8433-406c-be55-b2ba927c5ff7",
         "name": "Laure Santeiro",
         "rating": 80,
         "position": "CAM",
@@ -10209,7 +10209,7 @@
         }
     },
     {
-        "id": "009d7b18-fa05-4570-905d-922e16c8fdbc",
+        "id": "784ab08f-2c42-4a08-bbf8-0004cddaeaf5",
         "name": "N. Mazraoui",
         "rating": 80,
         "position": "RB",
@@ -10231,7 +10231,7 @@
         }
     },
     {
-        "id": "ca87c8dd-5321-4485-b7a4-72f8fbee18b7",
+        "id": "9982e02e-6054-4448-88fd-664936dea4b6",
         "name": "A. Iwobi",
         "rating": 80,
         "position": "LM",
@@ -10253,7 +10253,7 @@
         }
     },
     {
-        "id": "f68aacf0-f6f0-412e-a053-8a3e5c109ac1",
+        "id": "a0604d61-f596-4b37-b7f2-de60112e0445",
         "name": "J. Doku",
         "rating": 80,
         "position": "LW",
@@ -10275,7 +10275,7 @@
         }
     },
     {
-        "id": "93f8553f-3644-4dd3-9bc1-34f57cb3829b",
+        "id": "7797ba96-83ff-45e1-9349-a7db655e0cc5",
         "name": "Javi Galán",
         "rating": 80,
         "position": "LB",
@@ -10296,7 +10296,7 @@
         }
     },
     {
-        "id": "c06b3e8e-2095-4546-b9e5-abcfb2884ee5",
+        "id": "3ffbb60f-a5c5-427b-bc8d-bdedd248c1df",
         "name": "H. Vanaken",
         "rating": 80,
         "position": "CAM",
@@ -10317,7 +10317,7 @@
         }
     },
     {
-        "id": "cad42642-9017-434c-8dab-ce385e1af945",
+        "id": "c76e803c-c87c-41b0-bdb3-ba989ade6d3f",
         "name": "F. Medina",
         "rating": 79,
         "position": "CB",
